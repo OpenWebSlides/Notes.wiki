@@ -12,6 +12,6 @@ This is our hub to collect all ideas and collaborators for the COCOON project.
 * Sketch of ideal solution
 * Existing software and tools
 * [Hurdles to overcome](https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
-* Stakeholders and partners
+* [Stakeholders and partners](https://github.com/OpenWebSlides/Notes/wiki/Stakeholders-and-partners)
 * [Benefits for stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
 * [Project network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
