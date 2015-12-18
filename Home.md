@@ -8,7 +8,7 @@ This is our hub to collect all ideas and collaborators for the COCOON project.
 
 * Project text in Dutch
 * Project text in English
-* Current problems we want to solve
+* [Current problems we want to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * Sketch of ideal solution
 * Existing software and tools
 * [Hurdles to overcome] (https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
