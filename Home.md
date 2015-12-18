@@ -11,5 +11,5 @@ This is our hub to collect all ideas and collaborators for the COCOON project.
 * Current problems we want to solve
 * Sketch of ideal solution
 * Existing software and tools
-* Hurdles to overcome
+* [Hurdles to overcome] (https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
 * Stakeholders and partners
