@@ -1,0 +1,23 @@
+# Existing software
+
+## Sharing course material with other teachers
+
+* repository for courses at Flemish high schools [KlasCement](https://www.klascement.net/)
+
+## Annotations on websites
+
+* prevent digital scanning and annotate/summarize with the Chrome add-on [UseClark](http://www.useclark.com/)
+* annotations and editing of video material using [Panopto](http://panopto.com/)
+
+## Discussion and interaction among students
+
+* frequently used platform for discussion [Piazza](https://piazza.com/)
+
+## Overviews of tools
+
+* Flemish repository for digital teaching tools [digitale didactiek](http://www.digitaledidactiek.be/)
+
+## Miscellaneous
+
+* students like to get a notification when someone answers their question or gives input on a topic they want to follow
+* is there the possibility to integrate any of our ideas with social media such as Facebook and Twitter?
