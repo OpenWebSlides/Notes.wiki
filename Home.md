@@ -1,0 +1,15 @@
+# General overview of the COCOON project wiki
+
+Hi, and welcome to the COCOON project!
+
+This is our hub to collect all ideas and collaborators for the COCOON project.
+
+## Overview of sub-pages
+
+* Project text in Dutch
+* Project text in English
+* Current problems we want to solve
+* Sketch of ideal solution
+* Existing software and tools
+* Hurdles to overcome
+* Stakeholders and partners
