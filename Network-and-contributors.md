@@ -24,20 +24,16 @@
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
-<img src="" width="100">|[]()|||||[ ]()
-<img src="" width="100">|[]()|||||[ ]()
-<img src="" width="100">|[]()|||||[ ]()
-<img src="" width="100">|[]()|||||[ ]()
-
-* Bernard De Baets: Bernard.DeBaets@ugent.be
-* Stijn Van Hoey: stvhoey.vanhoey@ugent.be
-* Michiel Stock: Michiel.Stock@ugent.be
-* Wouter Naessens: wouter.naessens@ugent.be
-* Joris Van den Bossche: Joris.VandenBossche@ugent.be
+<img src="" width="100">|[Bernard De Baets]()||||Bernard.DeBaets@ugent.be|[ ]()
+<img src="" width="100">|[Stijn Van Hoey](https://www.linkedin.com/in/stijn-van-hoey-66bab723)||||stvhoey.vanhoey@ugent.be|[ ]()
+<img src="" width="100">|[Michiel Stock](https://www.linkedin.com/in/michielstock)||||wouter.naessens@ugent.be|[ ]()
+<img src="https://pbs.twimg.com/profile_images/449916495477239808/yvpHgrvK_400x400.jpeg" width="100">|[Wouter Naessens]()||||wouter.naessens@ugent.be|[@WouterNaessens](https://twitter.com/WouterNaessens)
+<img src="" width="100">|[Joris Van den Bossche]()||||Joris.VandenBossche@ugent.be|[ ]()
 
 ## Jupyter hub at ELIS
 
-* Francis wyffels: Francis.wyffels@elis.ugent.be
-* Joni Dambre: Joni.Dambre@ugent.be
-* Ira Korshunova: irene.korshunova@gmail.com
-
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="" width="100">|[Francis wyffels]()||||Francis.wyffels@elis.ugent.be|[@fwyffels](https://twitter.com/fwyffels)
+<img src="" width="100">|[Joni Dambre]()||||Joni.Dambre@ugent.be|[ ]()
+<img src="" width="100">|[Ira Korshunova]()||||irene.korshunova@gmail.com|[ ]()
