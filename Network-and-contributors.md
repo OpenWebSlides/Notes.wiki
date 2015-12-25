@@ -1,6 +1,6 @@
 # Project network and contributors
 
-## OpenWebSlides project members
+## OpenWebSlides project leaders
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
@@ -20,9 +20,14 @@
 <img src="https://media.licdn.com/media/p/8/000/296/1ce/23b7cff.jpg" width="100">|[Clio Janssens](https://www.linkedin.com/in/clio-janssens-399b716b)|Faculty of Psychology and Educational Sciences|PhD candidate|neuroscientist, educator|Clio.Janssens@ugent.be|[ ]()
 <img src="https://i1.rgstatic.net/ii/profile.image/AS%3A272352076365834%401441945203620_l/Marc_Brysbaert.png" width="100">|[Marc Brysbaert](https://www.researchgate.net/profile/Marc_Brysbaert)|Faculty of Psychology and Educational Sciences|Professor, head of department of experimental psychology|Supports the project, advisor|Marc.Brysbaert@ugent.be|[ ]()
 
-
-
 ## Jupyter hub at the bio-engineering faculty
+
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="" width="100">|[]()|||||[ ]()
+<img src="" width="100">|[]()|||||[ ]()
+<img src="" width="100">|[]()|||||[ ]()
+<img src="" width="100">|[]()|||||[ ]()
 
 * Bernard De Baets: Bernard.DeBaets@ugent.be
 * Stijn Van Hoey: stvhoey.vanhoey@ugent.be
