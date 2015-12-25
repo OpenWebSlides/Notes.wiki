@@ -5,3 +5,4 @@
 * [Stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Stakeholders-and-partners)
 * [Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
 * [Network](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
+* [Strategy](https://github.com/OpenWebSlides/Notes/wiki/Stategic-stuff#stategic-stuff)
