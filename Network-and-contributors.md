@@ -2,12 +2,12 @@
 
 ## OpenWebSlides project members
 
-Name|Faculty|Position|Contribution|Email|Twitter
----|---|---|---|---|---
-Ruben Verborgh|Faculty of Engineering and Architecture|post-doc|our tech-savvy expert, teaches a course with OpenWebSlides|ruben.verborgh@ugent.be|@RubenVerborgh
-Esther De Loof|Faculty of Psychology and Educational Sciences|FWO PhD candidate|investigates the neuroscience of learning, learning analytics, stategist and networker|Esther.DeLoof@ugent.be|@EstherDeLoof
-Bram De Jaegher|Faculty of Bioscience Engineering|2nd master student|tech-savvy student with user experience|Bram.DeJaegher@ugent.be|@BramDeJaegher
-Myrtle Verhaeven|Faculty of Bioscience Engineering & Faculty of Sciences|PhD candidate|our user experience expert with a focus on all end users|Myrtle.Verhaeven@ugent.be|@MyrtleVerhaeven
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="https://pbs.twimg.com/profile_images/378800000406566583/6de835fb0480a81b60691c2bedb5a5c0.jpeg" width="100">|Ruben Verborgh|Faculty of Engineering and Architecture|post-doc|our tech-savvy expert, teaches a course with OpenWebSlides|ruben.verborgh@ugent.be|@RubenVerborgh
+<img src="https://pbs.twimg.com/profile_images/674694446827618304/d2oDqqTu_400x400.jpg" width="100">|[Esther De Loof](https://twitter.com/estherdeloof)|Faculty of Psychology and Educational Sciences|FWO PhD candidate|investigates the neuroscience of learning, learning analytics, stategist and networker|Esther.DeLoof@ugent.be|@EstherDeLoof
+<img src="https://github.com/RubenVerborgh/InnoversityChallenge/blob/gh-pages/images/Bram.png" width="100">|Bram De Jaegher|Faculty of Bioscience Engineering|2nd master student|tech-savvy student with user experience|Bram.DeJaegher@ugent.be|@BramDeJaegher
+<img src="https://pbs.twimg.com/profile_images/674888811130695680/AIbEQLvi_400x400.jpg" width="100">|Myrtle Verhaeven|Faculty of Bioscience Engineering & Faculty of Sciences|PhD candidate|our user experience expert with a focus on all end users|Myrtle.Verhaeven@ugent.be|@MyrtleVerhaeven
 
 ## COCOON project leaders
 
