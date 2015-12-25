@@ -24,16 +24,16 @@
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
-<img src="" width="100">|[Bernard De Baets]()||||Bernard.DeBaets@ugent.be|[ ]()
-<img src="" width="100">|[Stijn Van Hoey](https://www.linkedin.com/in/stijn-van-hoey-66bab723)||||stvhoey.vanhoey@ugent.be|[ ]()
-<img src="" width="100">|[Michiel Stock](https://www.linkedin.com/in/michielstock)||||wouter.naessens@ugent.be|[ ]()
-<img src="https://pbs.twimg.com/profile_images/449916495477239808/yvpHgrvK_400x400.jpeg" width="100">|[Wouter Naessens]()||||wouter.naessens@ugent.be|[@WouterNaessens](https://twitter.com/WouterNaessens)
-<img src="" width="100">|[Joris Van den Bossche]()||||Joris.VandenBossche@ugent.be|[ ]()
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/13d/109/33e0bc1.jpg" width="100">|[Bernard De Baets](https://www.linkedin.com/in/bernard-de-baets-a9544b9)|Faculty of Bioscience Engineering|head of department of mathematical modelling, statistics and bioinformatics||Bernard.DeBaets@ugent.be|[ ]()
+<img src="" width="100">|[Stijn Van Hoey](https://www.linkedin.com/in/stijn-van-hoey-66bab723)|Faculty of Bioscience Engineering|||stvhoey.vanhoey@ugent.be|[ ]()
+<img src="" width="100">|[Michiel Stock](https://www.linkedin.com/in/michielstock)|Faculty of Bioscience Engineering|||wouter.naessens@ugent.be|[ ]()
+<img src="https://pbs.twimg.com/profile_images/449916495477239808/yvpHgrvK_400x400.jpeg" width="100">|[Wouter Naessens]()|Faculty of Bioscience Engineering|||wouter.naessens@ugent.be|[@WouterNaessens](https://twitter.com/WouterNaessens)
+<img src="" width="100">|[Joris Van den Bossche]()|Faculty of Bioscience Engineering|||Joris.VandenBossche@ugent.be|[ ]()
 
 ## Jupyter hub at ELIS
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
-<img src="" width="100">|[Francis wyffels]()||||Francis.wyffels@elis.ugent.be|[@fwyffels](https://twitter.com/fwyffels)
-<img src="" width="100">|[Joni Dambre]()||||Joni.Dambre@ugent.be|[ ]()
-<img src="" width="100">|[Ira Korshunova]()||||irene.korshunova@gmail.com|[ ]()
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/000/029/236/2d7a876.jpg" width="100">|[Francis wyffels](https://www.linkedin.com/in/francis-wyffels-198b894)|Faculty of Engineering and Architecture|Professor|interactive course on digital signal processing|Francis.wyffels@elis.ugent.be|[@fwyffels](https://twitter.com/fwyffels)
+<img src="https://pbs.twimg.com/profile_images/540467347538976768/xmeMpBPS_400x400.jpeg" width="100">|[Joni Dambre](http://reslab.elis.ugent.be/node/224)|Faculty of Engineering and Architecture|Professor|Jupyter notebook machine learning|Joni.Dambre@ugent.be|[@JoniDambre](https://twitter.com/jonidambre)
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">|[Ira Korshunova](https://www.linkedin.com/in/irakorshunova)|Faculty of Engineering and Architecture|PhD candidate|Jupyter notebook machine learning|irene.korshunova@gmail.com|[ ]()
