@@ -1,6 +1,15 @@
 # Project network and contributors
 
-## Project leaders
+## OpenWebSlides project members
+
+Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---
+Ruben Verborgh|Faculty of Engineering and Architecture|post-doc|our tech-savvy expert, teaches a course with OpenWebSlides|ruben.verborgh@ugent.be|@RubenVerborgh
+Esther De Loof|Faculty of Psychology and Educational Sciences|FWO PhD candidate|investigates the neuroscience of learning, learning analytics, stategist and networker|Esther.DeLoof@ugent.be|@EstherDeLoof
+Bram De Jaegher|Faculty of Bioscience Engineering|2nd master student|tech-savvy student with user experience|Bram.DeJaegher@ugent.be|@BramDeJaegher
+Myrtle Verhaeven|Faculty of Bioscience Engineering & Faculty of Sciences|PhD candidate|our user experience expert with a focus on all end users|Myrtle.Verhaeven@ugent.be|@MyrtleVerhaeven
+
+## COCOON project leaders
 
 * Stefaan Cottenier: stefaan.cottenier@ugent.be
 * Alain Verstraete: alain.verstraete@ugent.be
