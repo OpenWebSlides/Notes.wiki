@@ -3,7 +3,7 @@
 Here is some information on the interplay between the OpenWebSlides and the COCOON project.
 Plus an overview of who we want to reach with our ideas.
 
-## Member of the jury of both coaching sessions in December
+## Members of the jury of both coaching sessions in December
  |Name|Function|Email|Twitter
 ---|---|---|---|---
 <img src="https://pbs.twimg.com/profile_images/3564170273/f4494ae7c403a1d815ab1f9e9ebae68f_400x400.jpeg" width="100">|Anne De Paepe| rector| rector@UGent.be| [@anne_depaepe](https://twitter.com/anne_depaepe)
@@ -20,3 +20,18 @@ Plus an overview of who we want to reach with our ideas.
 <img src="http://jongeacademie.be/wp-content/uploads/cache/2013/10/jonckheere2-opheld1/944548659.jpg" width="100">|Koenraad Jonckheere|assistant professor in northern renaissance and baroque art|Koenraad.Jonckheere@UGent.be|[@koen_jonckheere](https://twitter.com/koen_jonckheere)
 <img src="http://users.ugent.be/~mvalcke/CV/images/V6763.jpg" width="100">|Martin Valcke|professor instructional sciences|Martin.Valcke@UGent.be|[@mvalcke1](https://twitter.com/mvalcke1)
 
+## Overview of all the faculties
+
+Ideally these are all the faculties we want to reach
+
+* Faculty of Arts and Philosophy
+* Faculty of Law
+* Faculty of Sciences
+* Faculty of Medicine and Health Sciences
+* Faculty of Engineering and Architecture
+* Faculty of Economics and Business Administration
+* Faculty of Veterinary Medicine
+* Faculty of Psychology and Educational Sciences
+* Faculty of Bioscience Engineering
+* Faculty of Pharmaceutical Sciences
+* Faculty of Political and Social Sciences
