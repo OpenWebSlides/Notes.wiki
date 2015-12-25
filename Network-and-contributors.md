@@ -24,11 +24,12 @@
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
-<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/13d/109/33e0bc1.jpg" width="100">|[Bernard De Baets](https://www.linkedin.com/in/bernard-de-baets-a9544b9)|Faculty of Bioscience Engineering|head of department of mathematical modelling, statistics and bioinformatics||Bernard.DeBaets@ugent.be|[ ]()
-<img src="" width="100">|[Stijn Van Hoey](https://www.linkedin.com/in/stijn-van-hoey-66bab723)|Faculty of Bioscience Engineering|||stvhoey.vanhoey@ugent.be|[ ]()
-<img src="" width="100">|[Michiel Stock](https://www.linkedin.com/in/michielstock)|Faculty of Bioscience Engineering|||wouter.naessens@ugent.be|[ ]()
-<img src="https://pbs.twimg.com/profile_images/449916495477239808/yvpHgrvK_400x400.jpeg" width="100">|[Wouter Naessens]()|Faculty of Bioscience Engineering|||wouter.naessens@ugent.be|[@WouterNaessens](https://twitter.com/WouterNaessens)
-<img src="" width="100">|[Joris Van den Bossche]()|Faculty of Bioscience Engineering|||Joris.VandenBossche@ugent.be|[ ]()
+<img src="https://pbs.twimg.com/profile_images/593312276452519937/MmzsDrzm_400x400.jpg" width="100">|[Stijn Van Hoey](https://www.linkedin.com/in/stijn-van-hoey-66bab723)|Faculty of Bioscience Engineering|PhD candidate, teaching assistant|Jupyter notebook and GitHub user, avid promoter of open science|stvhoey.vanhoey@ugent.be|[@SVanHoey](https://twitter.com/svanhoey)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/3/000/093/1d7/171898a.jpg" width="100">|[Michiel Stock](https://www.linkedin.com/in/michielstock)|Faculty of Bioscience Engineering|PhD candidate, teaching assistant|Jupyter notebook and GitHub user|Michiel.Stock@ugent.be|[@Michielstock](https://twitter.com/Michielstock)
+<img src="https://pbs.twimg.com/profile_images/449916495477239808/yvpHgrvK_400x400.jpeg" width="100">|[Wouter Naessens]()|Faculty of Bioscience Engineering|PhD candidate, teaching assistant|Jupyter notebook and GitHub user|wouter.naessens@ugent.be|[@WouterNaessens](https://twitter.com/WouterNaessens)
+<img src="http://www.kermit.ugent.be/images/photos/JorisVandenBossche.JPG" width="100">|[Joris Van den Bossche](http://www.kermit.ugent.be/phd%20students.php?navigatieId=78&categorieId=11)|Faculty of Bioscience Engineering|PhD candidate|Jupyter notebook and GitHub user|Joris.VandenBossche@ugent.be|[@jorisvdbossche](https://twitter.com/jorisvdbossche)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAIVAAAAJDY1YTgzODBlLWUxMTYtNDI2YS04ODY0LTdmZjhhMGZkMTgxOA.jpg" width="100">|[Daan Van Hauwermeiren](https://www.linkedin.com/in/daan-van-hauwermeiren-72478380)|Faculty of Bioscience Engineering|PhD candidate|Jupyter notebook and GitHub user|Daan.VanHauwermeiren@UGent.be|[]()
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/000/13d/109/33e0bc1.jpg" width="100">|[Bernard De Baets](https://www.linkedin.com/in/bernard-de-baets-a9544b9)|Faculty of Bioscience Engineering|head of department of mathematical modelling, statistics and bioinformatics|Supports the project, advisor|Bernard.DeBaets@ugent.be|[ ]()
 
 ## Jupyter hub at ELIS
 
