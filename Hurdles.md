@@ -4,13 +4,14 @@ Note: safety is a recurrent theme here
 
 ## Hurdles for students
 
-- fear of saying some thing stupid (maybe the student would prefer to remain anonymous or use a different user name)
+- fear of saying something stupid (maybe the student would prefer to remain anonymous or use a different user name)
 - fear of the technical requirements
 - co-creation (especially in large groups) comes at a considerable moderation cost
 - students might still prefer to make their course notes by hand, preventing a lot of notes and feedback from reaching the platform
 - the solution we offer should not create yet more fragmentation of the course material.
 - the solution we offer should actually benefit the students, but do they really experience these benefits? (often, the best study methods are actually the ones you feel worse about as a student)
-- social media still gets the most traffic, how will we be able to get the conversation on social media back to the course (is this even our objective or do we want to towards a sort of integration)
+- social media still gets the most traffic, how will we be able to get the conversation on social media back to the course (is this even our objective or do we want to go towards a sort of integration)
+- it should be clear when the course is complete (if the course is changing throughout the semester, how will I know I'm not missing out on anything?)
 
 ## Hurdles for teachers
 
@@ -24,9 +25,11 @@ Note: safety is a recurrent theme here
 - even if their is useful material of other professors online, I just want to make my own course (so what's the point of sharing my slides when the chances are small they will actually be used?)
 - teachers with little technological expertise might be overwhelmed by ambassadors that are highly skilled (as the pioneers that we are currently bringing together). Therefore, training a teacher with little technical skills might result in a much more convincing and effective ambassador towards the larger population of teachers.
 - the solution we offer should not create yet more fragmentation of the course material.
-- teachers don't believe in the relevance of cocreation by the students
-- teachers don't like to be judged on their teaching (especially when it's not your main job)
+- teachers don't believe in the relevance of co-creation by the students (do the students have any valuable input?)
+- teachers don't like to be judged on their teaching (especially when it's not their main job)
 - when a GitHub system is tracking the changes made to a course, it doesn't look good when a course is not being updated frequently enough (increased accountability)
+- dealing with the input of the students is time-consuming 
+- fear of losing control and final responsibility
 
 ## Hurdles for the UGent
 
