@@ -1,15 +1,41 @@
 # Benefits for stakeholders
 
+There are a number of big goals we want to reach:
+* allowing students to communicate on top of the course
+* course co-creation with students and professors
+* making course material less fragmented and searchable 
+
+To determine what goal we want to reach first, there a number of criteria we can measure them on:
+* how many students and professors are reached and/or will likely make use of this tool?
+* does this tool lead to a real increase in learning?
+* does this tool provide more comfort for the student (even if not necessarily enhances learning)?
+
+Keep in mind that most tools that enhance learning actually feel very bad for the student. Learning requires effort and effort is painful. When a learning strategy feels good for the student, that mostly means the student is not learning anything. We might have to lure students in with some added comfort and by structuring the discussion, not with the actual mechanism that increases their learning curve.
+
+So note that the list of benefits presented below might not exactly overlap with the benefits we want to promote towards our stakeholders.
+
 ## Benefits for students
 
 * 21st century skills
-* better courses because feedback from the students can easily be implemented (no more swipes)
+* better courses because feedback from the students can easily be implemented (no more course swipes)
+* integrated course material
+* feedback of students is actually used
+* group assignments receive the necessary infrastructure that facilitates communication
+* courses and slides can be read on any device
+* layout of the slides can be altered (e.g. print-friendly layout)
+* course material is less fragmented because all formats can be presented on the slide itself
 
 ## Benefits for teachers
 
-* a community of practice provides the necessary support for pioneers and second wave users
+* a community of practice (CoP) provides the necessary support for pioneers and second wave users
+* professors and assistants can more easily update the course (no more integrating of multiple altered copies)
+* easy to reuse slides in multiple presentations because the content and the layout are separate
+* by opting to use open source material, you can use demo's that are already available online
+* easy to use, there are a number of gui's so just pick the one that works best for you
 
 ## Benefits for UGent
 
 * co-creation is all the new hype
 * UGent can promote itself as an innovative university
+* UGent supports the grass-roots initiatives taken by its professors
+* this project is compatible with existing initiatives (to ensure a long-term vision)
