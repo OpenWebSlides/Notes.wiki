@@ -53,6 +53,8 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
 * partners within the UGent association (HoGent, Artvelde, Howest)
 * iMinds and iMindsX
+* [Zeus](https://zeus.ugent.be/)
+* [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
 
 ## Partners within the UGent
 
@@ -64,3 +66,5 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * for the Faculty of Medicine and Health Sciences: [Leen Aper](http://www.ugent.be/ge/img/faculteit/movingg-groep/medewerkers.htm)
 * other two winners of the competitive funding campaign
 * Hercules project (Alain Verstraete)
+* [Quality of education at the UGent](http://www.ugent.be/nl/univgent/waarvoor-staat-ugent/kwaliteitszorg)
+* onderwijsdirecteurs
