@@ -1,16 +1,28 @@
 # Ideal solution
 
-To be added: the end goal we envision.
+Overall, our goal is to reduce the distance between:
+* students and professors
+* student feedback and course improvement
+* the course and society
 
-* New mind set for the students (_attitudeswitch_) in which open is the default: open education, open data, open science.
+## A random collection of big goals
+
+* New mind set for the students (_attitudeswitch_) in which open is the default: open education, open data, open science. Ideally, open source should be a deal-maker or deal-breaker. 
 * Cause a mini-revolution in course materials at the UGent.
 * Students co-create the course and boost each others learning experience.
 * The best teachers learn from their students.
 * Group assignments get the structure they deserve.
 * Course material is no longer a closed off phenomenon, but a portal to society at large.
+* Feedback from society quickly reaches the course material (course material is validated and completed in an international context): increased quality and visibility
 * Integrated course material at the center of the conversation.
+* Courses are no longer a one-way story.
+* By disconnecting content from layout, a course and the slides could be two sides of the same coin, making the course material truly integrated.
+* The learning experience of the students is measurable and we can move towards evidence-based education. We are a research institution, right? So this is a logical step!
 
-Specific for the annotations:
+## Specific for the annotations
+
+We could use an illustrator to help visualize this part because this is currently lacking.
+
 * annotations can be private or public
 * annotations can be made anonymously
 * annotations can be voted on or liked
