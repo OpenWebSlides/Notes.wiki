@@ -26,15 +26,22 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * courses and slides can be read on any device
 * layout of the slides can be altered (e.g. print-friendly layout)
 * course material is less fragmented because all formats can be presented on the slide itself
+* by choosing an open standard, the students is able to customize the course material
+* everything we offer is optional, there is no pressure
 
 ## Benefits for teachers
 
+* professors are provided with direct feedback
 * a community of practice (CoP) provides the necessary support for pioneers and second wave users
+* actually most of the tools already exist, we only need a network of inspiration
 * professors and assistants can more easily update the course (no more integrating of multiple altered copies)
 * easy to reuse slides in multiple presentations because the content and the layout are separate
 * by opting to use open source material, you can use demo's that are already available online
 * easy to use, there are a number of gui's so just pick the one that works best for you
 * no more wasting time on layout, instead focus on structure
+* benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
+* by approving corrections or alterations suggested by the students or assistants, professors can easily update their courses
+* GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
 
 ## Benefits for UGent
 
