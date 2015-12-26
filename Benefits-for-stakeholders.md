@@ -14,6 +14,8 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 
 So note that the list of benefits presented below might not exactly overlap with the benefits we want to promote towards our stakeholders.
 
+Overall, strategically choosing an open standard allows you to benefit from tools developed by a worldwide community of users. Integration is no longer an obstacle. 
+
 ## Benefits for students
 
 * 21st century skills
@@ -32,6 +34,7 @@ So note that the list of benefits presented below might not exactly overlap with
 * easy to reuse slides in multiple presentations because the content and the layout are separate
 * by opting to use open source material, you can use demo's that are already available online
 * easy to use, there are a number of gui's so just pick the one that works best for you
+* no more wasting time on layout, instead focus on structure
 
 ## Benefits for UGent
 
