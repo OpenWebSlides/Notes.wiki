@@ -11,7 +11,7 @@ This is our hub to collect all ideas and collaborators for the OpenWebSlides and
 * Project text COCOON in Dutch
 * Project text COCOON in English
 * [Current problems we want to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
-* Sketch of ideal solution
+* [Sketch of ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Existing software and tools](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
 * [Hurdles to overcome](https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
 * [Stakeholders and partners](https://github.com/OpenWebSlides/Notes/wiki/Stakeholders-and-partners)
