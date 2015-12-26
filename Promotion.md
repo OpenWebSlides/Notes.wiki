@@ -2,6 +2,11 @@
 
 The main goal of the project is to connect pioneers at the UGent in a community of practice (CoP) and to share our experiences with our colleagues. 
 
+## Explore who to communicate to in what way
+
+* there are three types of professors: (1) those who dare, (2) those who dare but give up and (3) those who have fear
+* probe student experience via focus groups and questionnaires 
+
 ## Strategies for spreading the word
 
 * Start with a CoP and encourage related courses to follow. For example, a course that builds upon your own course or that precedes your course in the curriculum (you'll be able to reap the benefits from more fluent transitions between your course and related courses).
