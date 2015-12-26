@@ -6,3 +6,4 @@
 * [Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
 * [Network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
 * [Strategy](https://github.com/OpenWebSlides/Notes/wiki/Stategic-stuff#stategic-stuff)
+* [Promotion](https://github.com/OpenWebSlides/Notes/wiki/Promotion)
