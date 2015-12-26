@@ -46,8 +46,21 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 
 * various data-analysis departments across faculties 
 * the master in statistical data-analysis (e.g. contact them via Olivier Thas)
+* [Peter Dawyndt](http://www.ugent.be/en/people?ugentid=801001355633)
 * people with expertise in intellectual property law
 * communication experts ([Center for Persuasive Communication](http://www.cepec.ugent.be/members/) at the Faculty of Political and Social Sciences; David De Wolf (David.DeWolf@UGent.be) and Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie))
 * experts in the spread of digital innovation
 * Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
 * partners within the UGent association (HoGent, Artvelde, Howest)
+* iMinds and iMindsX
+
+## Partners within the UGent
+
+* DICT (we will be able to contact DICT through the innoversity challenge too, more information should reach us soon)
+* Minerva
+* [Onderwijsraad](https://www.ugent.be/intranet/nl/bestuur/centraal/onderwijsraad)
+* [Department of Educational Policy](http://www.ugent.be/en/@@departments?ugentid=CA10) with e.g. Jan Velghe
+* for the Faculty of Psychology and Educational Sciences: [Kris Erauw](https://telefoonboek.ugent.be/en/people/801000928631)
+* for the Faculty of Medicine and Health Sciences: [Leen Aper](http://www.ugent.be/ge/img/faculteit/movingg-groep/medewerkers.htm)
+* other two winners of the competitive funding campaign
+* Hercules project (Alain Verstraete)
