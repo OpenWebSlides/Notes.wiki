@@ -42,9 +42,11 @@ Not yet involved:
 ## Ideas for network expansion
 
 Here is a list of people we think might be interested or who could make a contribution to the project.
+Our goal is to bring all these people together in a _community of practice_ (CoP).
 
 * various data-analysis departments across faculties 
 * the master in statistical data-analysis (e.g. contact them via Olivier Thas)
 * people with expertise in intellectual property law
 * communication experts
 * experts in the spread of digital innovation
+* Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
