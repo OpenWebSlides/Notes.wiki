@@ -18,4 +18,4 @@ This is our hub to collect all ideas and collaborators for the OpenWebSlides and
 * [Benefits for stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
 * [Network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
 * [Stategic stuff](https://github.com/OpenWebSlides/Notes/wiki/Stategic-stuff#stategic-stuff)
-* [Promotion]()
+* [Promotion](https://github.com/OpenWebSlides/Notes/wiki/Promotion)
