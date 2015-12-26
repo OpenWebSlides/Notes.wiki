@@ -12,6 +12,11 @@ Note: safety is a recurrent theme here
 - the solution we offer should actually benefit the students, but do they really experience these benefits? (often, the best study methods are actually the ones you feel worse about as a student)
 - social media still gets the most traffic, how will we be able to get the conversation on social media back to the course (is this even our objective or do we want to go towards a sort of integration)
 - it should be clear when the course is complete (if the course is changing throughout the semester, how will I know I'm not missing out on anything?)
+- balance between incentivizing the students and undermining their intrinsic motivation
+- balance between offering opportunities and allowing students to shape their own learning trajectory
+- some students might prefer to remain passive during the lectures, so a more active teaching style might require a gradual build-up 
+- when the course is very diverse, students are less required to actively search for additional material
+- a diversified course might scare students off, instead this diversified material should be rolled out in different phases
 
 ## Hurdles for teachers
 
@@ -30,6 +35,9 @@ Note: safety is a recurrent theme here
 - when a GitHub system is tracking the changes made to a course, it doesn't look good when a course is not being updated frequently enough (increased accountability)
 - dealing with the input of the students is time-consuming 
 - fear of losing control and final responsibility
+- how to incentivize professors?
+- how to keep your audience engaged when the course material is already online? Actually, the time spent in the auditorium should offer something on top of the course notes. This means it required an additional effort by the professor to diversify the course material or to actively engage with the students. 
+- discussion on the online course should be followed by some feedback during the lecture (_terugkoppelingsmomenten_)
 
 ## Hurdles for the UGent
 
