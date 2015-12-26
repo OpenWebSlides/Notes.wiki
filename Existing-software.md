@@ -14,6 +14,7 @@
 * interact with fellow students on a course text and the interaction is automatically graded: [Perusall](http://perusall.com/instructor-support#instructor-getting-started)
 * frequently used platform for discussion: [Piazza](https://piazza.com/)
 * online course text by ACCO with interactive discussion and multimedia: [Sofia](https://www.sofialearn.com/)
+* group assignments: [Google docs](https://www.google.com/docs/about/)
 
 ## Overviews of tools
 
