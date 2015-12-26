@@ -18,5 +18,5 @@
 ## Problems the UGent experiences
 
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
-* How to handle MOOCs (Massive Online Open Courses)?
+* How to respond to MOOCs (Massive Online Open Courses)?
 * How to provide students with transferable skills and 21st century citizenship?
