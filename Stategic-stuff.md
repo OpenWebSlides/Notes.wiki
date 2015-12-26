@@ -3,7 +3,7 @@
 Here is some information on the interplay between the OpenWebSlides and the COCOON project.
 Plus an overview of who we want to reach with our ideas.
 
-## Members of the jury of both coaching sessions in December
+## Members of the Innoversity Challenge jury of both coaching sessions in December
  |Name|Function|Email|Twitter
 ---|---|---|---|---
 <img src="https://pbs.twimg.com/profile_images/3564170273/f4494ae7c403a1d815ab1f9e9ebae68f_400x400.jpeg" width="100">|Anne De Paepe| rector| rector@UGent.be| [@anne_depaepe](https://twitter.com/anne_depaepe)
@@ -22,16 +22,29 @@ Plus an overview of who we want to reach with our ideas.
 
 ## Overview of all the faculties
 
-Ideally these are all the faculties we want to reach
+Ideally these are all the faculties we want to reach. Some of them we are already reaching, others can be reached in various ways.
 
-* Faculty of Arts and Philosophy
-* Faculty of Law
+Already involved:
 * Faculty of Sciences
 * Faculty of Medicine and Health Sciences
 * Faculty of Engineering and Architecture
-* Faculty of Economics and Business Administration
-* Faculty of Veterinary Medicine
 * Faculty of Psychology and Educational Sciences
 * Faculty of Bioscience Engineering
+
+Not yet involved:
+* Faculty of Arts and Philosophy
+* Faculty of Law
+* Faculty of Economics and Business Administration
+* Faculty of Veterinary Medicine
 * Faculty of Pharmaceutical Sciences
 * Faculty of Political and Social Sciences
+
+## Ideas for network expansion
+
+Here is a list of people we think might be interested or who could make a contribution to the project.
+
+* various data-analysis departments across faculties 
+* the master in statistical data-analysis (e.g. contact them via Olivier Thas)
+* people with expertise in intellectual property law
+* communication experts
+* experts in the spread of digital innovation
