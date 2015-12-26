@@ -38,3 +38,11 @@
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/000/029/236/2d7a876.jpg" width="100">|[Francis wyffels](https://www.linkedin.com/in/francis-wyffels-198b894)|Faculty of Engineering and Architecture|Professor|Interactive course on digital signal processing|Francis.wyffels@elis.ugent.be|[@fwyffels](https://twitter.com/fwyffels)
 <img src="https://pbs.twimg.com/profile_images/540467347538976768/xmeMpBPS_400x400.jpeg" width="100">|[Joni Dambre](http://reslab.elis.ugent.be/node/224)|Faculty of Engineering and Architecture|Professor|Jupyter notebook machine learning|Joni.Dambre@ugent.be|[@JoniDambre](https://twitter.com/jonidambre)
 <img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">|[Ira Korshunova](https://www.linkedin.com/in/irakorshunova)|Faculty of Engineering and Architecture|PhD candidate|Jupyter notebook machine learning|irene.korshunova@gmail.com|[ ]()
+
+## Digital education unit at Artevelde
+
+ |Name|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/000/198/348/267051f.jpg" width="100">|[Dries Vanacker](https://www.linkedin.com/in/dries-vanacker-22191257)|educational developer, blended learning|Dries.Vanacker@arteveldehs.be|[@drievana](https://twitter.com/drievana)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/1/005/00a/050/11251d5.jpg" width="100">|[Frederic Raes](https://www.linkedin.com/in/frederic-raes-8b67a1)|educational developer, e-learning expert|Frederic.Raes@arteveldehs.be|[@raesfrederic](https://twitter.com/raesfrederic)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAM5AAAAJGFhMjhlMzQ5LTRjNmItNGEyMi1iM2NlLTE1MWMwNzVmZTQ4MQ.jpg" width="100">|[Lore Demedts](https://www.linkedin.com/in/lore-demedts-042a747)|educational developer|lore.demedts@arteveldehs.be|[ ]()
