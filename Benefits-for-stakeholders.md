@@ -42,3 +42,5 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * UGent can promote itself as an innovative university
 * UGent supports the grass-roots initiatives taken by its professors
 * this project is compatible with existing initiatives (to ensure a long-term vision)
+* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multidisciplinariteit_
+* learning patterns can more easily be mined for research and for evidence-based improvement of education
