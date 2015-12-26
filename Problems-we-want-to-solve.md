@@ -18,6 +18,7 @@
 
 ## Problems the UGent experiences
 
+* The UGent offers a lot of educational tools but most professors don't use them, while there is a large demand from the students (e.g., response technology during the courses, online learning trajectories).
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
 * How to respond to MOOCs (Massive Online Open Courses)?
 * How to provide students with transferable skills and 21st century citizenship?
