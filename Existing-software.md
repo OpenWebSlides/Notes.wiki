@@ -19,7 +19,17 @@
 
 * Flemish repository for digital teaching tools [digitale didactiek](http://www.digitaledidactiek.be/)
 
+## Let's radically choose an open format
+
+By using open source software, we are able to make use of the tools that are being developed elsewhere.
+
+* GitHub
+* OpenWebSlides (aka HTML slides)
+
 ## Miscellaneous
 
 * students like to get a notification when someone answers their question or gives input on a topic they want to follow
-* is there the possibility to integrate any of our ideas with social media such as Facebook and Twitter?
+* is it possible to integrate any of our ideas with social media such as Facebook and Twitter?
+* can these tools be integrated with other platforms or are they closed/stand-alone?
+* is it possible to integrate any of this with CAS and/or Minerva?
+* is it just another app or platform, causing more fragmentation of the course material?
