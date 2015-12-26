@@ -1,6 +1,7 @@
 [Home](https://github.com/OpenWebSlides/Notes/wiki#general-overview-of-the-cocoon-project-wiki)
 * [Problems to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Existing software](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
+* [Ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Hurdles](https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
 * [Stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Stakeholders-and-partners)
 * [Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
