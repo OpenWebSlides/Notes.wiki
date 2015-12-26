@@ -9,6 +9,10 @@
 * prevent digital scanning and annotate/summarize with the Chrome add-on [UseClark](http://www.useclark.com/)
 * annotations and editing of video material using [Panopto](http://panopto.com/)
 
+Note: is there already a good tool for taking digital notes during the lecture? By having digital notes, students can easily share and compare notes without having to copy notes and figure out each others hand writing. 
+
+Note: is there already a good tool for annotating video material. This would be of great added value to our integrated course material.
+
 ## Discussion and interaction among students
 
 * interact with fellow students on a course text and the interaction is automatically graded: [Perusall](http://perusall.com/instructor-support#instructor-getting-started)
