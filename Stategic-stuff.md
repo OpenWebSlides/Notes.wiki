@@ -47,6 +47,7 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * various data-analysis departments across faculties 
 * the master in statistical data-analysis (e.g. contact them via Olivier Thas)
 * people with expertise in intellectual property law
-* communication experts
+* communication experts (Center for Persuasive Communication at the Faculty of Political and Social Sciences; David De Wolf (David.DeWolf@UGent.be) and Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie))
 * experts in the spread of digital innovation
 * Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
+* partners within the UGent association (HoGent, Artvelde, Howest)
