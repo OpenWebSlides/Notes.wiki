@@ -27,6 +27,7 @@ We could use an illustrator to help visualize this part because this is currentl
 * annotations can be made anonymously
 * annotations can be voted on or liked
 * annotations can be labeled (e.g., open question, answered question, added material, suggestion for course correction, course notes)
+* annotations have their own URL so you can easily link to them
 * users can respond to each others public annotations
 * users are notified when their annotations is responded to
 * unread annotations are highlighted in the margin of the text and thus automatically draw the attention
