@@ -6,6 +6,7 @@
 
 ## Annotations on websites
 
+* annotate and highlight anything on the web with [Diigo](https://www.diigo.com/)
 * prevent digital scanning and annotate/summarize with the Chrome add-on [UseClark](http://www.useclark.com/)
 * annotations and editing of video material using [Panopto](http://panopto.com/)
 
