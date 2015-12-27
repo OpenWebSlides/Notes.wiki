@@ -1,4 +1,4 @@
-# Stategic stuff
+# Network expansion
 
 Here is some information on the interplay between the OpenWebSlides and the COCOON project.
 Plus an overview of who we want to reach with our ideas.
