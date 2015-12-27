@@ -56,6 +56,7 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * iMinds and iMindsX
 * [Zeus](https://zeus.ugent.be/)
 * [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
+* Student organizations
 
 ## Partners within the UGent
 
