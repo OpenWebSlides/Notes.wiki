@@ -18,6 +18,7 @@ Overall, our goal is to reduce the distance between:
 * Courses are no longer a one-way story.
 * By disconnecting content from layout, a course and the slides could be two sides of the same coin, making the course material truly integrated.
 * The learning experience of the students is measurable and we can move towards evidence-based education. We are a research institution, right? So this is a logical step!
+* we have great tools to develop and debug software, why don't we collectively debug courses too?
 
 ## Specific for the annotations
 
