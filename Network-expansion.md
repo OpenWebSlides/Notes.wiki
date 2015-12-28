@@ -58,6 +58,7 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
 * Student organizations
 * [Jan De Neve](https://www.linkedin.com/in/jan-de-neve-5b042032) (teaches statistics in 1st bachelor of psychology)
+* [Tijs Rotsaert](https://www.linkedin.com/in/tijs-rotsaert-614b5b60) (PhD student in pedagogy, specialized in peer feedback)
 
 ## Partners within the UGent
 
