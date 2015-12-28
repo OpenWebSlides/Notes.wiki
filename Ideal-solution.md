@@ -33,3 +33,4 @@ We could use an illustrator to help visualize this part because this is currentl
 * unread annotations are highlighted in the margin of the text and thus automatically draw the attention
 * users can use multiple filters (e.g., show no annotations, only show my own annotations, only show the annotations made by a specific person (e.g. the professor), only show the unread annotations, only show the personally tagged annotations)
 * in a separate view, annotations can be listed according to e.g., date, number of responses, number of likes, number of times read.
+* because the annotations have a lot of metadata we can customize views (e.g. sidestream)
