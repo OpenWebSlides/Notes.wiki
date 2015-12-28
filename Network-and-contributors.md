@@ -44,7 +44,7 @@
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
 <img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|doctoral researcher|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
-<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">|[Raphael Caluwe]()|Faculty of Law|master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
+<img src="https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/Raphael.png" width="100">|[Raphael Caluwe]()|Faculty of Law|master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
 
 
 ## Digital education unit at Artevelde
