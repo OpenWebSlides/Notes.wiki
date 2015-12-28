@@ -40,6 +40,7 @@ Note: safety is a recurrent theme here
 - discussion on the online course should be followed by some feedback during the lecture (_terugkoppelingsmomenten_)
 - the transition from Latex to WebSlides is logical (more dynamic platform), but is there an easy converter?
 - are there any other ways to facilitate conversion from e.g. powerpoint to WebSlides (hard because of the graphical layout)
+- actually there is no need for being scared of intellectual property right infringements. The WebSlides or Jupyter courses are as safe as any other course. the security is not built into the course, it is built into the key to access the course (the CAS system).
 
 ## Hurdles for the UGent
 
