@@ -39,6 +39,14 @@
 <img src="https://pbs.twimg.com/profile_images/540467347538976768/xmeMpBPS_400x400.jpeg" width="100">|[Joni Dambre](http://reslab.elis.ugent.be/node/224)|Faculty of Engineering and Architecture|Professor|Jupyter notebook machine learning|Joni.Dambre@ugent.be|[@JoniDambre](https://twitter.com/jonidambre)
 <img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">|[Ira Korshunova](https://www.linkedin.com/in/irakorshunova)|Faculty of Engineering and Architecture|PhD candidate|Jupyter notebook machine learning|irene.korshunova@gmail.com|[ ]()
 
+## Intellectual property rights and ICT law
+
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|doctoral researcher|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">|[Raphael Caluwe]()|Faculty of Law|master student|specializes in contract law, intellectual property law|raphael.caluwe@hotmail.com|[]()
+
+
 ## Digital education unit at Artevelde
 
  |Name|Contribution|Email|Twitter
