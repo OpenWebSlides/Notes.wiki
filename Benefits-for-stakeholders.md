@@ -35,13 +35,16 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * a community of practice (CoP) provides the necessary support for pioneers and second wave users
 * actually most of the tools already exist, we only need a network of inspiration
 * professors and assistants can more easily update the course (no more integrating of multiple altered copies)
-* easy to reuse slides in multiple presentations because the content and the layout are separate
-* by opting to use open source material, you can use demo's that are already available online
+* easy to reuse slides in multiple presentations because the content (structure) and the layout are separate
+* by opting to use open source material, you can use demo's that are already available online (no need to create everything yourself)
 * easy to use, there are a number of gui's so just pick the one that works best for you
 * no more wasting time on layout, instead focus on structure
 * benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
 * by approving corrections or alterations suggested by the students or assistants, professors can easily update their courses
 * GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
+* the course keeps growing spontaneously throughout the years (it doesn't need to be perfect from the start)
+* no more problems with multimedia during the lectures
+* OpenWebSlides are handy extension of your CV
 
 ## Benefits for UGent
 
@@ -51,3 +54,6 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * this project is compatible with existing initiatives (to ensure a long-term vision)
 * this project is in line with the goals of the UGent: _activerend onderwijs_ and _multidisciplinariteit_
 * learning patterns can more easily be mined for research and for evidence-based improvement of education
+* this technology is already there (it is being used worldwide + UGent has a GitHub and Jupyter notebook infrastructure) so all we need to do is use it in order to stay relevant
+* extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
+* OpenWebSlides support our global commitment
