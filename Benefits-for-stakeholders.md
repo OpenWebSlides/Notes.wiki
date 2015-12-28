@@ -23,11 +23,13 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * integrated course material
 * feedback of students is actually used
 * group assignments receive the necessary infrastructure that facilitates communication
-* courses and slides can be read on any device
+* courses and slides can be read on any device (mobile)
 * layout of the slides can be altered (e.g. print-friendly layout)
 * course material is less fragmented because all formats can be presented on the slide itself
 * by choosing an open standard, the students is able to customize the course material
 * everything we offer is optional, there is no pressure
+* there are a number of tutorials and online support to help you get started as well as nice gui's
+* by forking the course you can make alterations without any consequences when making an error
 
 ## Benefits for teachers
 
