@@ -6,6 +6,8 @@ The main goal of the project is to connect pioneers at the UGent in a community 
 
 * there are three types of professors: (1) those who dare, (2) those who dare but give up and (3) those who have fear
 * probe student experience via focus groups and questionnaires 
+* how large is the student population who (1) wants to use these tools anonymously, (2) use these tools under their own name, (3) co-create the course with their professors
+* is incentivizing needed or does it suffice to play into the natural needs of students and professors (could undermine intrinsic motivation)?
 
 ## Strategies for spreading the word
 
