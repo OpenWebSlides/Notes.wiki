@@ -39,3 +39,4 @@ By using open source software, we are able to make use of the tools that are bei
 * can these tools be integrated with other platforms or are they closed/stand-alone?
 * is it possible to integrate any of this with CAS and/or Minerva?
 * is it just another app or platform, causing more fragmentation of the course material?
+* some publishers like [O'Reilly](http://shop.oreilly.com/) offer digital courses too
