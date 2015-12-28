@@ -38,6 +38,8 @@ Note: safety is a recurrent theme here
 - how to incentivize professors?
 - how to keep your audience engaged when the course material is already online? Actually, the time spent in the auditorium should offer something on top of the course notes. This means it required an additional effort by the professor to diversify the course material or to actively engage with the students. 
 - discussion on the online course should be followed by some feedback during the lecture (_terugkoppelingsmomenten_)
+- the transition from Latex to WebSlides is logical (more dynamic platform), but is there an easy converter?
+- are there any other ways to facilitate conversion from e.g. powerpoint to WebSlides (hard because of the graphical layout)
 
 ## Hurdles for the UGent
 
