@@ -17,6 +17,7 @@ Note: safety is a recurrent theme here
 - some students might prefer to remain passive during the lectures, so a more active teaching style might require a gradual build-up 
 - when the course is very diverse, students are less required to actively search for additional material
 - a diversified course might scare students off, instead this diversified material should be rolled out in different phases
+- having a lot of notes sticking to a course at the start of the semester is not a good idea: instead, either directly implement suggestions in the course or discard them when forking a new course for the next year.
 
 ## Hurdles for teachers
 
