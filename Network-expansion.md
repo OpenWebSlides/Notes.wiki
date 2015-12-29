@@ -39,6 +39,10 @@ Not yet involved:
 * Faculty of Pharmaceutical Sciences
 * Faculty of Political and Social Sciences
 
+## Faculties and topics involved in the Innoversity Challenge
+
+
+
 ## Ideas for network expansion
 
 Here is a list of people we think might be interested or who could make a contribution to the project.
