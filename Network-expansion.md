@@ -11,7 +11,7 @@ Plus an overview of who we want to reach with our ideas.
 <img src="http://www.ugent.be/img/DBZ/communicatie/portretten/koengoethals.jpg/@@images/ddfe8197-74b0-4336-85c3-71d54df3a7ee.jpeg" width="100">|Koen Goethals| chief academic administrator|Koen.Goethals@UGent.be|[@KoenGoethals](https://twitter.com/koengoethals)
 <img src="https://pbs.twimg.com/profile_images/524115053008531456/HVZoJs1y_400x400.jpeg" width="100">|Jeroen Vanden Berghe| chief logistics administrator | Jeroen.VandenBerghe@UGent.be| [@VdBergheJ](https://twitter.com/VdBergheJ)
 <img src="https://pbs.twimg.com/profile_images/549288585988276224/7f3iTCcJ_400x400.jpeg" width="100">|Kristiaan Versluys|director of educational affairs|Kristiaan.Versluys@UGent.be|[@KVersluys](https://twitter.com/kversluys)
-<img src="https://webapps.ugent.be/guavatar/photo/801001682908/8e815ca476c042b982986b4596570054/1451053647156/877883e181c33a5066a8a7a213506257/MEDIUM" width="100">|Danny Schellemans| director ICT department|Danny.Schellemans@UGent.be|[@DSchellemans](https://twitter.com/dschellemans)
+<img src="" width="100">|Danny Schellemans| director ICT department|Danny.Schellemans@UGent.be|[@DSchellemans](https://twitter.com/dschellemans)
 <img src="https://www.iminds.be/~/media/iminds/images/aboutus/profiles/rik%20van%20de%20walle.ashx?h=340&w=340&crop=1" width="100">|Rik Van de Walle|dean FEA|Rik.VandeWalle@UGent.be|[@rvdwalle](https://twitter.com/rvdwalle?lang=en)
 <img src="http://www.scripts.ugent.be/sites/default/files/Isabel%20Van%20Driessche_2_klein.jpg" width="100">|Isabel Van Driessche| secretariat of the board of governors, head of the department of inorganic and physical chemistry|Isabel.VanDriessche@UGent.be|[@ivdriess](https://twitter.com/ivdriess)
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAUsAAAAJDNiYzUwM2E4LWZhN2QtNDJjZC04ZGU5LTgxZDdiOTgzYzQzNw.jpg" width="100">|Isabel Verniers |MTI², ECMI, UGent|Isabel.Verniers@mti2.eu|[@IsaVerniers](https://twitter.com/isaverniers)
@@ -26,6 +26,7 @@ Ideally these are all the faculties we want to reach. Some of them we are alread
 
 Already involved:
 * Faculty of Sciences
+* Faculty of Law
 * Faculty of Medicine and Health Sciences
 * Faculty of Engineering and Architecture
 * Faculty of Psychology and Educational Sciences
@@ -33,7 +34,6 @@ Already involved:
 
 Not yet involved:
 * Faculty of Arts and Philosophy
-* Faculty of Law
 * Faculty of Economics and Business Administration
 * Faculty of Veterinary Medicine
 * Faculty of Pharmaceutical Sciences
