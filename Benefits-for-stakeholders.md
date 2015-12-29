@@ -65,3 +65,4 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * this technology is already there (it is being used worldwide + UGent has a GitHub and Jupyter notebook infrastructure) so all we need to do is use it in order to stay relevant
 * extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
 * OpenWebSlides support our global commitment
+* maatschappelijke en economische valorisatie
