@@ -22,7 +22,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * open is the default
 * better courses because feedback from the students can easily be implemented (no more course swipes)
 * integrated course material
-* feedback of students is actually used
+* feedback an input of students is actually used
 * group assignments receive the necessary infrastructure that facilitates communication
 * courses and slides can be read on any device (mobile)
 * layout of the slides can be altered (e.g. print-friendly layout)
@@ -34,6 +34,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * conversation attracted away from Facebook (but if you want to stay there, you can use out URLs to refer to specific parts of the course)
 * conversations are structures on top of the course
 * evaluation of the courses is immediate and in two directions
+* interactive course material leads to real learning benefits
 
 ## Benefits for teachers
 
@@ -53,6 +54,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * OpenWebSlides are handy extension of your CV
 * evaluation of the courses is immediate and in two directions
 * students are putting in the effort of clarifying difficult parts of the course together, why not use that material that is there anyway?
+* feedback form the outside reaches the course
 
 ## Benefits for UGent
 
