@@ -55,6 +55,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * evaluation of the courses is immediate and in two directions
 * students are putting in the effort of clarifying difficult parts of the course together, why not use that material that is there anyway?
 * feedback form the outside reaches the course
+* increased international visibility
 
 ## Benefits for UGent
 
