@@ -52,6 +52,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * no more problems with multimedia during the lectures
 * OpenWebSlides are handy extension of your CV
 * evaluation of the courses is immediate and in two directions
+* students are putting in the effort of clarifying difficult parts of the course together, why not use that material that is there anyway?
 
 ## Benefits for UGent
 
