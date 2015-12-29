@@ -57,6 +57,11 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * feedback form the outside reaches the course
 * increased international visibility
 * answer a question only once, reduce you inbox overload
+* proposed adjustments can be validated and implemented with one mouse click
+* first step towards multidisciplinary education
+* the courses continuously evolves and remains up-to-date
+* course maintains itself
+* there is always a backup (history) of adjustments made, so you never lose discarded chuncks
 
 ## Benefits for UGent
 
@@ -70,3 +75,5 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
 * OpenWebSlides support our global commitment
 * maatschappelijke en economische valorisatie
+* free publicity for the UGent
+* better student-professor interaction
