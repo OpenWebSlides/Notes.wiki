@@ -32,6 +32,17 @@ By using open source software, we are able to make use of the tools that are bei
 * GitHub
 * OpenWebSlides (aka HTML slides)
 
+Gui's for making slides
+
+* switch between slide templates with [reveal.js](http://lab.hakim.se/reveal-js/)
+* visual editor for making slides named [Slides](http://slides.com/)
+* visual editor for making slides named [Shower](http://shwr.me/)
+
+On Jupyter notebooks
+
+* a simple way to share Jupyter Notebooks: [nbviewer](http://nbviewer.ipython.org/)
+* want to see an [example?](http://nbviewer.ipython.org/github/CamDavidsonPilon/Probabilistic-Programming-and-Bayesian-Methods-for-Hackers/blob/master/Chapter1_Introduction/Chapter1.ipynb)
+
 ## Miscellaneous
 
 * students like to get a notification when someone answers their question or gives input on a topic they want to follow
@@ -40,3 +51,5 @@ By using open source software, we are able to make use of the tools that are bei
 * is it possible to integrate any of this with CAS and/or Minerva?
 * is it just another app or platform, causing more fragmentation of the course material?
 * some publishers like [O'Reilly](http://shop.oreilly.com/) offer digital courses too
+* video on lessons learned from [teaching programming](https://www.youtube.com/watch?v=1e26rp6qPbA)
+* example of [iMindsX course](http://compmatphys.org/) by Stefaan Cottenier 
