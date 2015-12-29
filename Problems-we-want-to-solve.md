@@ -22,3 +22,4 @@
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
 * How to respond to MOOCs (Massive Online Open Courses)?
 * How to provide students with transferable skills and 21st century citizenship?
+* Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there. With WebSlides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically.
