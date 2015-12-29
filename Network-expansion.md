@@ -41,7 +41,17 @@ Not yet involved:
 
 ## Faculties and topics involved in the Innoversity Challenge
 
+Overview of the numbers of ideas submitted to the challenge across faculties.
 
+![](https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/index.png)
+
+Overview of the topics that have been selected for the first coaching session. Our project certainly covers the first four topics.
+
+* _Crowd_: how can students co-create course material and solutions to their problems?
+* _Democracy_: how can we bring students ans professors together?
+* _Audiovisual_: how can we provide the necessary audiovisual support for teaching/learning?
+* _Dual learning_: how can we bring the Ghent community closer together?
+* _Marketplace_: how do we install a market where competences, skills and knowledge can be traded?
 
 ## Ideas for network expansion
 
