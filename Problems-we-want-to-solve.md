@@ -9,6 +9,7 @@
 * Discussion on the course material has largely moved to social media, a trend that seems difficult to reverse as these media benefit from high traffic. However, these social media are poorly structured for conversations with a large number of students. They just seem to be the best option among a number of unfavorable options. In addition, these platforms are closed off instead of open. There is often no possibility of feedback from the teacher (possibly, students are shying away from critical remarks and prefer the comfort of a group of friends to answer questions). Foreign or visiting students can experience difficulty accessing these closed groups. Facebook is awfully distracting during the exams.
 * There are few really well organized platforms for group assignments. For example a paragraph or chunk of code was removed a few weeks ago and can't be retrieved.
 * The fora on Minerva can be a bit of a wall of shame (you can't remove or adjust a comment once it is made).
+* You know a concept of equation was explained in some course from previous years or possibly in another UGent course, but where did I put my download of that course? I wish there was a link right here on this page that takes me there... (e.g., basic course in mathematics taught in 1st bachelor). Looking at it from another perspective: why oh why am I learning this abstract stuff? What could it be useful for? I wish there was a link right here on this page that takes me there...(e.g., specialized course in the masters).
 
 ## Problems teachers experience
 
