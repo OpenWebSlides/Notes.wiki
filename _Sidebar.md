@@ -5,7 +5,6 @@
 * [Ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Existing software](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
 * [Hurdles](https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
-* [Stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Stakeholders-and-partners)
 * [Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
 * [Network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
 * [Network expansion](https://github.com/OpenWebSlides/Notes/wiki/Network-expansion)
