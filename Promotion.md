@@ -8,7 +8,7 @@ The main goal of the project is to connect pioneers at the UGent in a community 
 * how large is the student population who (1) wants to use these tools anonymously, (2) use these tools under their own name, (3) co-create the course with their professors
 * is incentivizing needed or does it suffice to play into the natural needs of students and professors (could undermine intrinsic motivation)?
 
-Researchers at Artevelde have differentiated three professor profiles related to using blended courses ([article](http://www.themahogeronderwijs.org/assets/2015-1/De-docent-als-sleutelfiguur-bij-blended-learning.pdf)). There are three types of professors:  
+Researchers at Artevelde have differentiated three professor profiles related to using blended courses ([article](http://www.themahogeronderwijs.org/assets/2015-1/De-docent-als-sleutelfiguur-bij-blended-learning.pdf)). There are three types of professors that can be differentiated using a questionnaire:  
 > 1. those who are enthusiastic, dare to give it a try and have sufficient skills,  
 > 2. those who see the advantages, initially dare but risk giving up due to limited skills,   
 > 3. those who are not interested and lack even the basic skills.   
