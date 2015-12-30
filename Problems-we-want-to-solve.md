@@ -1,15 +1,38 @@
 # Problems we want to solve
 
+Below we will list the problems that our three main stakeholders face. Please add or refine if we have overlooked existing concerns.
+
 ## Problems students experience
 
-* The feedback generated during teaching evaluations doesn't lead to visible changes, so why participate?
-* The feedback is rather general, there is little room for nuance.
-* Errors or poorly formulated sections of the course need to be clarified from scratch each year and then the forum is swiped again.
-* Course material is fragmented across multiple platforms (especially across courses).
-* Discussion on the course material has largely moved to social media, a trend that seems difficult to reverse as these media benefit from high traffic. However, these social media are poorly structured for conversations with a large number of students. They just seem to be the best option among a number of unfavorable options. In addition, these platforms are closed off instead of open. There is often no possibility of feedback from the teacher (possibly, students are shying away from critical remarks and prefer the comfort of a group of friends to answer questions). Foreign or visiting students can experience difficulty accessing these closed groups. Facebook is awfully distracting during the exams.
+### Fragmented courses
+* Course material is fragmented across multiple platforms (slides, course text, course notes, external tutorials, articles, lab notes, exercises).
+* This fragmentation is particularly noticeable across courses because each professor uses his/her own favorite platform (external to Minerva).
+
+### Courses are not updated
+* The feedback generated during course and teacher evaluations at the end of the year doesn't lead to visible changes, so why participate?
+* The feedback is rather general, there is little room for nuance or specific remarks.
+* Errors or poorly formulated sections of the course need to be clarified from scratch each year via forums and then the Minerva forum is swiped again or a new Facebook group is created.
+
+### Lacking cooperation technology
 * There are few really well organized platforms for group assignments. For example a paragraph or chunk of code was removed a few weeks ago and can't be retrieved.
+
+### Lacking communication technology
 * The fora on Minerva can be a bit of a wall of shame (you can't remove or adjust a comment once it is made).
-* You know a concept or equation was explained in some course from previous years or possibly in another UGent course, but where did I put my download of that course? I wish there was a link right here on this page that takes me there... (e.g., basic course in mathematics taught in 1st bachelor). Looking at it from another perspective: why oh why am I learning this abstract stuff? What could it be useful for? I wish there was a link right here on this page that takes me there...(e.g., specialized course in the masters).
+* Some students don't dare to post on Minerva out of fear of saying something stupid (you can't post anonymously).
+* Discussion on the course material has largely moved to social media (Facebook), a trend that seems difficult to reverse as these media benefit from high traffic. 
+* These social media are poorly structured for conversations with a large number of students. They just seem to be the best option among a number of unfavorable options. 
+* These platforms are closed off instead of open. 
+* Foreign or visiting students can experience difficulty accessing these closed groups. 
+* There is often no possibility of feedback from the teacher (possibly, students are shying away from critical remarks and prefer the comfort of a group of friends to pose questions). 
+* Facebook is awfully distracting during the exams.
+
+### No good search function across courses
+* You know a concept or equation was explained in some course from previous years or possibly in another UGent course, but where did I put (my download of) that course? I wish there was a link right here on this page that could take me there... (e.g., basic course in mathematics taught in 1st bachelor). Looking at it from another perspective: why oh why am I learning this abstract stuff? What could it be useful for? I wish there was a link right here on this page that would take me there...(e.g., specialized course in the masters).
+
+
+> **Interim conclusion**  
+> Open webslides solve the problem of fragmented courses by allowing all content to be embedded within the HTML structure. They also allow for easy course updates when placed within a system such as GitHub. Using GitHub it also becomes easy to coordinate group assignments. 
+> The lack of good communication tools and of good search functions is not directly solved by GitHub in a very user friendly way. Indeed, questions can be posed using issues and the description of commits, but we are lacking an integrated interface such as Perusall.
 
 ## Problems teachers experience
 
