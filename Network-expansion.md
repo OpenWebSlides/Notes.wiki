@@ -86,3 +86,4 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * Hercules project (Alain Verstraete)
 * [Quality of education at the UGent](http://www.ugent.be/nl/univgent/waarvoor-staat-ugent/kwaliteitszorg)
 * onderwijsdirecteurs
+* faculty of [educational sciences](http://www.onderwijskunde.ugent.be/)
