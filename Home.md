@@ -1,12 +1,12 @@
-# General overview of the OpenWebSlides and COCOON project wiki
+# General overview of the Open Webslides wiki
 
-Hi, and welcome to the OpenWebSlides and COCOON project!
+Hi, and welcome to the Open Webslides and COCOON project!
 
-This is our hub to collect all ideas and collaborators for the OpenWebSlides and COCOON project.
+This is our hub to collect all ideas and collaborators for the Open Webslides and COCOON project.
 
 ## Overview of sub-pages
 
-* Project text OpenWebSlides [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/Open%20source%20lesslides%20die%20iedereen%20kan%20delen%20en%20aanpassen.pdf)
+* Project text Open Webslides [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/Open%20source%20lesslides%20die%20iedereen%20kan%20delen%20en%20aanpassen.pdf)
 * Project text COCOON [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/COCOON-onderwijsinnovatieproject.pdf)
 * [Current problems we want to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Sketch of ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
