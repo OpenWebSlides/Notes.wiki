@@ -45,7 +45,7 @@
 ---|---|---|---|---|---|---
 <img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|doctoral researcher|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
 <img src="https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/Raphael.png" width="100">|[Raphael Caluwe]()|Faculty of Law|master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
-<img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|master student|specializes in contract law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
+<img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|master student|specializes in corporate law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
 
 ## Digital education unit at Artevelde
 
