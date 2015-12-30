@@ -19,29 +19,27 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 ## Benefits for students
 
 ### Overarching goals
-### Fragmented courses
-### Courses are not updated
-### Lacking cooperation technology
-### Lacking communication technology
-### No good search function across courses
-
-
 * 21st century skills
-* open is the default
-* better courses because feedback from the students can easily be implemented (no more course swipes)
-* integrated course material
-* feedback an input of students is actually used
+* open is the default mindset 
+
+### No more fragmented courses
+* integrated course material with embedded media, code etc.
+
+### Courses are not updated
+* better courses because feedback from the students can easily be implemented (no more information loss through forum swipes)
+* feedback and input of students is actually used
+
+### Lacking cooperation technology
 * group assignments receive the necessary infrastructure that facilitates communication
+
+### Lacking communication technology
+* conversation is structured on top of the course
+* conversation is drawn away from Facebook (but if you want to stay there, you can use our URLs to refer to specific parts of the course)
+
+### Bonus benefits
 * courses and slides can be read on any device (mobile)
 * layout of the slides can be altered (e.g. print-friendly layout)
-* course material is less fragmented because all formats can be presented on the slide itself
-* by choosing an open standard, the students is able to customize the course material
-* everything we offer is optional, there is no pressure
-* there are a number of tutorials and online support to help you get started as well as nice gui's
-* by forking the course you can make alterations without any consequences when making an error
-* conversation attracted away from Facebook (but if you want to stay there, you can use out URLs to refer to specific parts of the course)
-* conversations are structures on top of the course
-* evaluation of the courses is immediate and in two directions
+* by choosing an open standard, the students are able to customize the course material
 * interactive course material leads to real learning benefits
 
 ## Benefits for teachers
