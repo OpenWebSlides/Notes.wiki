@@ -4,18 +4,25 @@ Hi, and welcome to the Open Webslides and COCOON project!
 
 This is our hub to collect all ideas and collaborators for the Open Webslides and COCOON project.
 
-## Overview of sub-pages
+## Project overview
 
-* Project text Open Webslides [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/Open%20source%20lesslides%20die%20iedereen%20kan%20delen%20en%20aanpassen.pdf)
-* Project text COCOON [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/COCOON-onderwijsinnovatieproject.pdf)
+Why this project?
 * [Current problems we want to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Sketch of ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
+* [Benefits for stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
+
+How to implement?
 * [Existing software and tools](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
 * [Hurdles to overcome](https://github.com/OpenWebSlides/Notes/wiki/Hurdles#hurdles-to-overcome)
-* [Benefits for stakeholders](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)
-* [Network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
 * [Network expansion](https://github.com/OpenWebSlides/Notes/wiki/Network-expansion)
+
+What will we do?
+* Project text Open Webslides [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/Open%20source%20lesslides%20die%20iedereen%20kan%20delen%20en%20aanpassen.pdf)
+* Project text COCOON [in Dutch](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/COCOON-onderwijsinnovatieproject.pdf)
 * [Promotion](https://github.com/OpenWebSlides/Notes/wiki/Promotion)
+
+Who is involved?
+* [Network and contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)
 
 ## Idea development frameworks offered by MTI2
 
@@ -27,7 +34,7 @@ _Clear customer pain?_ [see Current problems](https://github.com/OpenWebSlides/N
 > Level of pain awareness?  
 > Access to the customer?  
 
-_Solution brings clear gain to the customer?_ [see Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)  
+_Solution brings clear gain to the customer?_ [see Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders) and [Ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)  
   
 > Clear solution?  
 > Clearly connects to the needs?  
