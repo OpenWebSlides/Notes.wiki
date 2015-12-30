@@ -9,6 +9,9 @@
 * annotate and highlight anything on the web with [Diigo](https://www.diigo.com/)
 * prevent digital scanning and annotate/summarize with the Chrome add-on [UseClark](http://www.useclark.com/)
 * annotations and editing of video material using [Panopto](http://panopto.com/)
+* open source [GitHub project](https://github.com/openannotation/annotator/) called [Annotator](http://annotatorjs.org/)
+* suite of collaborative web-based annotation tools currently under development at MIT [Annotation Studio](http://www.annotationstudio.org/)
+* quick-and-dirty documentation generator [Docco](http://jashkenas.github.io/docco/) (notes that you add to the slides can be used to generate a textbook draft automatically)
 
 Note: is there already a good tool for taking digital notes during the lecture? By having digital notes, students can easily share and compare notes without having to copy notes and figure out each others hand writing. 
 
