@@ -20,6 +20,10 @@ Note: safety is a recurrent theme here
 - having a lot of notes sticking to a course at the start of the semester is not a good idea: instead, either directly implement suggestions in the course or discard them when forking a new course for the next year.
 - some students do all the work and the others profit (is that really a problem? is there really a learning benefit?)
 
+* everything we offer is optional, there is no pressure
+* there are a number of tutorials and online support to help you get started as well as nice gui's
+* by forking the course you can make alterations without any consequences when making an error
+
 ## Hurdles for teachers
 
 - fear of the technical requirements
