@@ -1,7 +1,7 @@
 [Open Webslides](https://github.com/OpenWebSlides/Notes/wiki#general-overview-of-the-cocoon-project-wiki)  
 
 Why this project?
-* [Current problems(https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
+* [Current problems](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Benefits](https://github.com/OpenWebSlides/Notes/wiki/Benefits-for-stakeholders)  
 
