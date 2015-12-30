@@ -63,3 +63,4 @@ On Jupyter notebooks
 * insightful video on lessons learned from [teaching programming](https://www.youtube.com/watch?v=1e26rp6qPbA)
 * example of [iMindsX course](http://compmatphys.org/) by Stefaan Cottenier 
 * [conversion](http://pandoc.org/) to other formats
+* Example of strong international visibility: [dr. Joel Guerrero](http://www.dicat.unige.it/guerrero/) has an amazing course about computational fluid dynamics his [slides/tutorials](http://www.dicat.unige.it/guerrero/ http://www.dicat.unige.it/guerrero/OpenFOAM_course2015b.html) are used by a tremendous amount of people even researchers at the Ugent  
