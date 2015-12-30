@@ -46,34 +46,26 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 
 ## Benefits for teachers
 
-### Education needs to be more time efficient
-### Teaching evaluations
+### Education becomes more time efficient
+* professors and assistants can more easily update the course (no more integrating of multiple altered copies across assistants)
+* with one mouse click, professors can validate or discard corrections or alterations suggested by the students or assistants (students are putting in the effort of clarifying difficult parts of the course together anyway, so why not use this material?)
+* the course keeps growing spontaneously and remains up-to-date throughout the years (it doesn't need to be perfect from the start)
+* answer a question only once by validating suggestions, and reduce your inbox overload in following years
 
+### Useful teaching evaluations
+* professors are provided with direct student feedback
+* evaluation goes in two directions (misconceptions can be clarified)
 
-* professors are provided with direct feedback
-* a community of practice (CoP) provides the necessary support for pioneers and second wave users
-* actually most of the tools already exist, we only need a network of inspiration
-* professors and assistants can more easily update the course (no more integrating of multiple altered copies)
-* easy to reuse slides in multiple presentations because the content (structure) and the layout are separate
-* by opting to use open source material, you can use demo's that are already available online (no need to create everything yourself)
-* easy to use, there are a number of gui's so just pick the one that works best for you
-* no more wasting time on layout, instead focus on structure
-* benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
-* by approving corrections or alterations suggested by the students or assistants, professors can easily update their courses
-* GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
-* the course keeps growing spontaneously throughout the years (it doesn't need to be perfect from the start)
-* no more problems with multimedia during the lectures
-* OpenWebSlides are handy extension of your CV
-* evaluation of the courses is immediate and in two directions
-* students are putting in the effort of clarifying difficult parts of the course together, why not use that material that is there anyway?
-* feedback from the outside reaches the course
+### When slides are shared openly
 * increased international visibility
-* answer a question only once, reduce you inbox overload
-* proposed adjustments can be validated and implemented with one mouse click
-* first step towards multidisciplinary education
-* the courses continuously evolves and remains up-to-date
-* course maintains itself
-* there is always a backup (history) of adjustments made, so you never lose discarded chuncks
+* feedback from the outside reaches the course
+* for postdoctoral researchers: open webslides form a handy extension of your CV
+
+### Bonus benefits
+* no more problems with multimedia during the lectures, all media is embedded
+* no more wasting time on layout, instead focus on structure
+* easy to reuse slides in multiple presentations because the content (structure) and the layout are separate
+* there is always a backup (GitHub history) of adjustments made, so you never lose discarded chunks
 
 ## Benefits for UGent
 
