@@ -46,6 +46,15 @@ Note: safety is a recurrent theme here
 - there are many different kinds of slides and slides are used in various ways (e.g., from a set of pictures to illustrate a story to a text-heavy summary of the course), is there any territory we are not covering?
 - using WebSlides and Annotations will change the structure of the course and the way of teaching. Are you ready for this?
 
+### Low implementation cost
+* easy to make, there are a number of GUIs so just pick the one that works best for you
+* a community of practice (CoP) provides the necessary support for pioneers and second wave users
+* actually most of the tools already exist, we only need a network of inspiration
+* by opting to use open source material, you can use demo's that are already available online (no need to create everything yourself)
+* benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
+* GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
+
+
 ## Hurdles for the UGent
 
 - intellectual property issues
