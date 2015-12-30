@@ -2,7 +2,7 @@
 
 Hi, and welcome to the Open Webslides and COCOON project!
 
-This is our hub to collect all ideas and collaborators for the Open Webslides and COCOON project. To be clear, the webslides are one part of the COCOON project, with the other part being annotations. Although this site mainly focuses on the webslides, we have also included input on the annotations.
+This is our hub to collect all ideas and collaborators for the Open Webslides and COCOON project. To be clear, the webslides are one part of the COCOON project, with the other parts being annotations and Jupyter notebook courses. Although this site mainly focuses on the webslides, we have also included input on the annotations and Jupyter notebook courses.
 
 ![](https://github.com/OpenWebSlides/Notes/blob/master/Images/Brainstorm.jpg)
 
