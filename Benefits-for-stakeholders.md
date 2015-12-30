@@ -76,7 +76,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * maatschappelijke en economische valorisatie
 * free publicity for the UGent
 * better student-professor interaction
-* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multidisciplinariteit_
+* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multiperspectivisme_
 
 **_activerend onderwijs_**  
 > * ICT tools should benefit communication skills  
@@ -85,7 +85,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 > * students might prefer to stay passive
 > * important to make participation part of the student evaluation
 
-**_multidisciplinariteit_**  
+**_multiperspectivisme_**  
 > * link course to parts of other courses
 > * create courses that integrate skills from other courses
 > * provide room for students to choose courses from other faculties (minor, major, elective course, basic courses across faculties in 1st bachelor)
