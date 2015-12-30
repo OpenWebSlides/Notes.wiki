@@ -21,7 +21,7 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 ### No more fragmented courses
 * integrated course material with embedded media, code etc.
 
-### Courses are not updated
+### Courses are updated
 * better courses because feedback from the students can easily be implemented (no more information loss through forum swipes)
 * feedback and input of students is actually used
 
