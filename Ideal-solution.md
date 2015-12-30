@@ -1,11 +1,21 @@
 # Ideal solution
 
+This is where we dream about the ideal solution: one versatile platform containing all media that allows students to co-create the course material with the professors and where students can easily communicate with each other on top of the course. Have a look at the [COCOON proposal](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/COCOON-onderwijsinnovatieproject.pdf) for more information on our vision and the learning benefits such an environment could generate.
+
 Overall, our goal is to reduce the distance between:
+* fragments of the course material
+* various courses
+* the course and the conversation about the course
+* students and fellow-students 
 * students and professors
 * student feedback and course improvement
 * the course and society
+* the UGent and future students
+* the UGent and future collaborators
 
-## A random collection of big goals
+## Overarching goals
+
+Here is a list of the big goals we have in mind that apply to the open webslides, but also to the Jupyter notebook courses and the annotation project.
 
 * New mind set for the students (_attitudeswitch_) in which open is the default: open education, open data, open science. Ideally, open source should be a deal-maker or deal-breaker. 
 * Cause a mini-revolution in course materials at the UGent.
@@ -20,9 +30,9 @@ Overall, our goal is to reduce the distance between:
 * The learning experience of the students is measurable and we can move towards evidence-based education. We are a research institution, right? So this is a logical step!
 * we have great tools to develop and debug software, why don't we collectively debug courses too?
 
-## Specific for the annotations
+## Specific vision for the annotations
 
-We could use an illustrator to help visualize this part because this is currently lacking.
+_We could use an illustrator to help visualize this part because a full-fledged version of this technology is currently lacking._
 
 * annotations can be private or public
 * annotations can be made anonymously
