@@ -1,20 +1,16 @@
 # Benefits for stakeholders
 
 There are a number of big goals we want to reach:
-* allowing students to communicate on top of the course
 * course co-creation with students and professors
 * making course material less fragmented and searchable 
+* allowing students to communicate on top of the course
 
-To determine what goal we want to reach first, there a number of criteria we can measure them on:
+To determine what goal we want to emphasize, we can measure them on a number of criteria:
 * how many students and professors are reached and/or will likely make use of this tool?
 * does this tool lead to a real increase in learning?
-* does this tool provide more comfort for the student (even if not necessarily enhances learning)?
+* does this tool provide more comfort for the student (even if not necessarily enhancing learning)?
 
 Keep in mind that most tools that enhance learning actually feel very bad for the student. Learning requires effort and effort is painful. When a learning strategy feels good for the student, that mostly means the student is not learning anything. We might have to lure students in with some added comfort and by structuring the discussion, not with the actual mechanism that increases their learning curve.
-
-So note that the list of benefits presented below might not exactly overlap with the benefits we want to promote towards our stakeholders.
-
-Overall, strategically choosing an open standard allows you to benefit from tools developed by a worldwide community of users. Integration is no longer an obstacle. 
 
 ## Benefits for students
 
@@ -35,6 +31,9 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 ### Lacking communication technology
 * conversation is structured on top of the course
 * conversation is drawn away from Facebook (but if you want to stay there, you can use our URLs to refer to specific parts of the course)
+
+### Search function
+* webslides are searchable like webpages
 
 ### Bonus benefits
 * courses and slides can be read on any device (mobile)
