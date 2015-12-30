@@ -86,7 +86,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 **_activerend onderwijs_**  
 > * ICT tools should benefit communication skills  
 > * students should acquire skills in shaping their own learning trajectory (lifelong learning objective)  
-> * UGent has not clarified the methodologies to implement _activating education_ (e.g. blended learning and flipped classrooms)
+> * UGent has not clarified the methodologies to implement _activerend onderwijs_ (e.g. blended learning and flipped classrooms)
 > * students might prefer to stay passive
 > * important to make participation part of the student evaluation
 
