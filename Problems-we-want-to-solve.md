@@ -40,6 +40,7 @@ Below we will list the problems that our three main stakeholders face. Please ad
 * Professors and teaching postdoctoral researchers are mainly rewarded for their publications, not for their teaching. So they want to waste as little time as possible.
 * Keeping a course up to date is no priority.
 * High amount of emails from students clutter up the inbox.
+* When sending question emails, students often fail to specify on what particular part of the course they have a question.
 
 ### Teaching evaluations
 * Feedback from the students only arrives at the end of the year when it's already too late.
@@ -48,15 +49,19 @@ Below we will list the problems that our three main stakeholders face. Please ad
 * The valuable feedback that students do provide on social media or the Minerva fora are hard to access or require a lot of time to filter. 
 
 > **Interim conclusion**  
-> Open webslides make it more easy to update courses by simply placing them in a GitHub system and accepting or rejecting suggested changes.
+> Open webslides make it more easy to update courses by simply placing them in a GitHub system and accepting or rejecting suggested changes. By being responsive to students in a time efficient and visible year throughout the course, better evaluations are to be expected.
 
 ## Problems the UGent experiences
 
-* The UGent offers a lot of educational tools but most professors don't use them, while there is a large demand from the students (e.g., response technology during the courses, online learning trajectories).
+### Responsibility towards the students
+* How to provide students with transferable skills and 21st century citizenship?
+* How to achieve _activerend onderwijs_ and _multiperspectivisme_? (two goals of the UGent)
+
+### Future perspective
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
 * How to respond to MOOCs (Massive Online Open Courses)?
-* How to provide students with transferable skills and 21st century citizenship?
-* Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there. With WebSlides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically.
+* Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there.
+* The UGent offers a lot of educational tools but most professors don't use them, while there is a large demand from the students (e.g., response technology during the courses, online learning trajectories).
 
 > **Interim conclusion**  
-> 
+> Open webslides naturally allow for increased student activation and multidisciplinary views via the material students add to the course. With webslides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically. So any investments you do make in ICT will pay off.
