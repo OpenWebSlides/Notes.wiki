@@ -18,6 +18,14 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 
 ## Benefits for students
 
+### Overarching goals
+### Fragmented courses
+### Courses are not updated
+### Lacking cooperation technology
+### Lacking communication technology
+### No good search function across courses
+
+
 * 21st century skills
 * open is the default
 * better courses because feedback from the students can easily be implemented (no more course swipes)
@@ -37,6 +45,10 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * interactive course material leads to real learning benefits
 
 ## Benefits for teachers
+
+### Education needs to be more time efficient
+### Teaching evaluations
+
 
 * professors are provided with direct feedback
 * a community of practice (CoP) provides the necessary support for pioneers and second wave users
