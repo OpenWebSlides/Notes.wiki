@@ -69,7 +69,6 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * UGent can promote itself as an innovative university
 * UGent supports the grass-roots initiatives taken by its professors
 * this project is compatible with existing initiatives (to ensure a long-term vision)
-* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multidisciplinariteit_
 * learning patterns can more easily be mined for research and for evidence-based improvement of education
 * this technology is already there (it is being used worldwide + UGent has a GitHub and Jupyter notebook infrastructure) so all we need to do is use it in order to stay relevant
 * extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
@@ -77,3 +76,17 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * maatschappelijke en economische valorisatie
 * free publicity for the UGent
 * better student-professor interaction
+* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multidisciplinariteit_
+
+**_activerend onderwijs_**  
+> * ICT tools should benefit communication skills  
+> * students should acquire skills in shaping their own learning trajectory (lifelong learning objective)  
+> * UGent has not clarified the methodologies to implement _activating education_ (e.g. blended learning and flipped classrooms)
+> * students might prefer to stay passive
+> * important to make participation part of the student evaluation
+
+**_multidisciplinariteit_**  
+> * link course to parts of other courses
+> * create courses that integrate skills from other courses
+> * provide room for students to choose courses from other faculties (minor, major, elective course, basic courses across faculties in 1st bachelor)
+> * bring multidisciplinary research to education
