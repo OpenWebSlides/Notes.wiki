@@ -17,18 +17,25 @@ Overall, our goal is to reduce the distance between:
 
 Here is a list of the big goals we have in mind that apply to the open webslides, but also to the Jupyter notebook courses and the annotation project.
 
+### Open-source mindset 
 * New mind set for the students (_attitudeswitch_) in which open is the default: open education, open data, open science. Ideally, open source should be a deal-maker or deal-breaker. 
-* Cause a mini-revolution in course materials at the UGent.
-* Students co-create the course and boost each others learning experience.
+* We have great tools to develop and debug software, why don't we collectively debug courses too?
+
+### Co-creation in a learning community
+* Courses are no longer a one-way story.
+* Students co-create the course and boost each other's learning experience.
 * The best teachers learn from their students.
-* Group assignments get the structure they deserve.
 * Course material is no longer a closed off phenomenon, but a portal to society at large.
 * Feedback from society quickly reaches the course material (course material is validated and completed in an international context): increased quality and visibility
+
+### Technology that aids learning
+* Cause a mini-revolution in course materials at the UGent.
+* Group assignments get the structure they deserve.
 * Integrated course material at the center of the conversation.
-* Courses are no longer a one-way story.
 * By disconnecting content from layout, a course and the slides could be two sides of the same coin, making the course material truly integrated.
+
+### Evidence-based education
 * The learning experience of the students is measurable and we can move towards evidence-based education. We are a research institution, right? So this is a logical step!
-* we have great tools to develop and debug software, why don't we collectively debug courses too?
 
 ## Specific vision for the annotations
 
