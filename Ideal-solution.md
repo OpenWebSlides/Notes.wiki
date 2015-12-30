@@ -41,14 +41,21 @@ Here is a list of the big goals we have in mind that apply to the open webslides
 
 _We could use an illustrator to help visualize this part because a full-fledged version of this technology is currently lacking._
 
+### Dare to debate
 * annotations can be private or public
 * annotations can be made anonymously
-* annotations can be voted on or liked
-* annotations can be labeled (e.g., open question, answered question, added material, suggestion for course correction, course notes)
-* annotations have their own URL so you can easily link to them
-* users can respond to each others public annotations
+
+### Start a conversation
+* users can respond to each other's public annotations
 * users are notified when their annotations is responded to
 * unread annotations are highlighted in the margin of the text and thus automatically draw the attention
-* users can use multiple filters (e.g., show no annotations, only show my own annotations, only show the annotations made by a specific person (e.g. the professor), only show the unread annotations, only show the personally tagged annotations)
+
+### Structure the conversation
+* annotations can be labeled (e.g., open question, answered question, added material, suggestion for course correction, course notes)
+* annotations have their own URL so you can easily link to them
+* annotations can be voted on or liked
+
+### Filter out what matters
+* because the annotations have a lot of metadata we can customize views (e.g. side stream)
 * in a separate view, annotations can be listed according to e.g., date, number of responses, number of likes, number of times read.
-* because the annotations have a lot of metadata we can customize views (e.g. sidestream)
+* users can use multiple filters (e.g., show no annotations, only show my own annotations, only show the annotations made by a specific person (e.g. the professor), only show the unread annotations, only show the personally tagged annotations)
