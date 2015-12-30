@@ -49,7 +49,7 @@ Below we will list the problems that our three main stakeholders currently face.
 * The valuable feedback that students do provide on social media or the Minerva fora are hard to access or require a lot of time to filter. 
 
 > **Interim conclusion**  
-> Open webslides make it more easy to update courses by simply placing them in a GitHub system and accepting or rejecting suggested changes. By being responsive to students in a time efficient and visible year throughout the course, better evaluations are to be expected.
+> Open webslides make it more easy to update courses by simply placing them in a GitHub system and accepting or rejecting suggested changes. By being responsive to students in a time efficient and visible way throughout the course, better evaluations are to be expected.
 
 ## Problems the UGent experiences
 
