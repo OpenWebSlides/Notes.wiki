@@ -63,5 +63,9 @@ Below we will list the problems that our three main stakeholders currently face.
 * Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there.
 * The UGent offers a lot of educational tools but most professors don't use them, while there is a large demand from the students (e.g., response technology during the courses, online learning trajectories).
 
+### How to assert the public presence of the UGent
+* How can the UGent increase the visibility of its expertise in education and research?
+* How to attract collaborations with the public and private sector?
+
 > **Interim conclusion**  
-> Open webslides naturally allow for increased student activation and multidisciplinary views via the material students add to the course. With webslides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically. So any investments you do make in ICT will pay off.
+> Open webslides naturally allow for increased student activation and multidisciplinary views via the material students add to the course. With webslides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically. So any investments you do make in ICT will pay off. By sharing the webslides online, the UGent further positions itself in the knowledge market.
