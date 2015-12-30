@@ -43,9 +43,10 @@
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
-<img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|doctoral researcher|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
-<img src="https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/Raphael.png" width="100">|[Raphael Caluwe]()|Faculty of Law|master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
-<img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|master student|specializes in corporate law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
+<img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|PhD candidate|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
+<img src="https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/Raphael.png" width="100">|[Raphaël Caluwé]()|Faculty of Law|2nd master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
+<img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|2nd master student|specializes in corporate law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
+<img src="http://www.law.ugent.be/fli/user/images/user21.png" width="100">|[Hendrik Van Hees](http://www.law.ugent.be/fli/staff/staff.php?staffid=21)|Faculty of Law|Professor|teaches intellectual property law|hendrik.vanhees@ugent.be |[ ]()
 
 ## Digital education unit at Artevelde
 
