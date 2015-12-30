@@ -6,10 +6,8 @@ This is our hub to collect all ideas and collaborators for the OpenWebSlides and
 
 ## Overview of sub-pages
 
-* Project text OpenWebSlides in Dutch
-* Project text OpenWebSlides in English
-* Project text COCOON in Dutch
-* Project text COCOON in English
+* [Project text OpenWebSlides in Dutch]()
+* [Project text COCOON in Dutch]()
 * [Current problems we want to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Sketch of ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Existing software and tools](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
