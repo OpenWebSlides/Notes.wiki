@@ -25,10 +25,10 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 * better courses because feedback from the students can easily be implemented (no more information loss through forum swipes)
 * feedback and input of students is actually used
 
-### Lacking cooperation technology
+### Cooperation technology
 * group assignments receive the necessary infrastructure that facilitates communication
 
-### Lacking communication technology
+### Communication technology
 * conversation is structured on top of the course
 * conversation is drawn away from Facebook (but if you want to stay there, you can use our URLs to refer to specific parts of the course)
 
