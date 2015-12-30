@@ -9,9 +9,9 @@ Below we will list the problems that our three main stakeholders face. Please ad
 * This fragmentation is particularly noticeable across courses because each professor uses his/her own favorite platform (external to Minerva).
 
 ### Courses are not updated
-* The feedback generated during course and teacher evaluations at the end of the year doesn't lead to visible changes, so why participate?
+* The feedback elicited from the students during course and teacher evaluations at the end of the year doesn't lead to visible changes, so why participate?
 * The feedback is rather general, there is little room for nuance or specific remarks.
-* Errors or poorly formulated sections of the course need to be clarified from scratch each year via forums and then the Minerva forum is swiped again or a new Facebook group is created.
+* Errors or poorly formulated sections of the course need to be clarified by the students from scratch each year via forums and then at the end of the year the Minerva forum is swiped again or a new Facebook group is created.
 
 ### Lacking cooperation technology
 * There are few really well organized platforms for group assignments. For example a paragraph or chunk of code was removed a few weeks ago and can't be retrieved.
@@ -36,10 +36,19 @@ Below we will list the problems that our three main stakeholders face. Please ad
 
 ## Problems teachers experience
 
+### Education needs to be more time efficient
+* Professors and teaching postdoctoral researchers are mainly rewarded for their publications, not for their teaching. So they want to waste as little time as possible.
+* Keeping a course up to date is no priority.
+* High amount of emails from students clutter up the inbox.
+
+### Teaching evaluations
 * Feedback from the students only arrives at the end of the year when it's already too late.
 * Feedback is an evaluation tool for career progress, rather than for course improvement.
 * Student feedback is collected in a nonspecific way, so it is not clear what parts of the course should be adjusted.
 * The valuable feedback that students do provide on social media or the Minerva fora are hard to access or require a lot of time to filter. 
+
+> **Interim conclusion**  
+> Open webslides make it more easy to update courses by simply placing them in a GitHub system and accepting or rejecting suggested changes.
 
 ## Problems the UGent experiences
 
@@ -48,3 +57,6 @@ Below we will list the problems that our three main stakeholders face. Please ad
 * How to respond to MOOCs (Massive Online Open Courses)?
 * How to provide students with transferable skills and 21st century citizenship?
 * Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there. With WebSlides that are rich in media (e.g., include code) you lure traffic back to the course and the conversation will follow automatically.
+
+> **Interim conclusion**  
+> 
