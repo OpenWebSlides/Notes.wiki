@@ -1,6 +1,6 @@
 # Problems we want to solve
 
-Below we will list the problems that our three main stakeholders face. Please add or refine if we have overlooked existing concerns.
+Below we will list the problems that our three main stakeholders currently face. Please add or refine if we have overlooked existing concerns.
 
 ## Problems students experience
 
