@@ -43,6 +43,7 @@ Note: safety is a recurrent theme here
 - are there any other ways to facilitate conversion from e.g. powerpoint to WebSlides (hard because of the graphical layout)
 - actually there is no need for being scared of intellectual property right infringements. The WebSlides or Jupyter courses are as safe as any other course. the security is not built into the course, it is built into the key to access the course (the CAS system).
 - there are many different kinds of slides and slides are used in various ways (e.g., from a set of pictures to illustrate a story to a text-heavy summary of the course), is there any territory we are not covering?
+- using WebSlides and Annotations will change the structure of the course and the way of teaching. Are you ready for this?
 
 ## Hurdles for the UGent
 
