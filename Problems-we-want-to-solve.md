@@ -57,7 +57,7 @@ Below we will list the problems that our three main stakeholders currently face.
 * How to provide students with transferable skills and 21st century citizenship?
 * How to achieve _activerend onderwijs_ and _multiperspectivisme_? (two goals of the UGent)
 
-### Future perspective
+### Future educational perspective
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
 * How to respond to MOOCs (Massive Online Open Courses)?
 * Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there.
