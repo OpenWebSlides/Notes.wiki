@@ -54,7 +54,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 * OpenWebSlides are handy extension of your CV
 * evaluation of the courses is immediate and in two directions
 * students are putting in the effort of clarifying difficult parts of the course together, why not use that material that is there anyway?
-* feedback form the outside reaches the course
+* feedback from the outside reaches the course
 * increased international visibility
 * answer a question only once, reduce you inbox overload
 * proposed adjustments can be validated and implemented with one mouse click
@@ -65,18 +65,23 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 
 ## Benefits for UGent
 
+### Responsibility towards the students
+* better student-professor interaction
+* open webslides support our global commitment
+* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multiperspectivisme_ (see below for a definition)
+
+### Future educational perspective
 * co-creation is all the new hype
 * UGent can promote itself as an innovative university
 * UGent supports the grass-roots initiatives taken by its professors
+* this technology is already there (it is being used worldwide + UGent has a GitHub and Jupyter notebook infrastructure) so all we need to do is use it in order to stay relevant
 * this project is compatible with existing initiatives (to ensure a long-term vision)
 * learning patterns can more easily be mined for research and for evidence-based improvement of education
-* this technology is already there (it is being used worldwide + UGent has a GitHub and Jupyter notebook infrastructure) so all we need to do is use it in order to stay relevant
-* extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
-* OpenWebSlides support our global commitment
-* maatschappelijke en economische valorisatie
+
+### How to assert the public presence of the UGent
 * free publicity for the UGent
-* better student-professor interaction
-* this project is in line with the goals of the UGent: _activerend onderwijs_ and _multiperspectivisme_
+* increase societal and economic impact
+* extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
 
 **_activerend onderwijs_**  
 > * ICT tools should benefit communication skills  
