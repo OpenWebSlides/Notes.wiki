@@ -65,7 +65,9 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * communication experts ([Center for Persuasive Communication](http://www.cepec.ugent.be/members/) and [Research group for Media and ICT (MICT)](http://www.ugent.be/ps/communicatiewetenschappen/en/research/mict/overview.htm) at the Faculty of Political and Social Sciences; David De Wolf (David.DeWolf@UGent.be) and Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie))
 * experts in the spread of digital innovation
 * Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
-* other pioneers at [Elis](https://www.elis.ugent.be/en/node/1214) (in particular [Multimedia Lab](http://multimedialab.elis.ugent.be/about))
+* other pioneers at [Elis](https://www.elis.ugent.be/en/node/1214) (in particular [Multimedia Lab](http://multimedialab.elis.ugent.be/about))?
+* other pioneers at the Bioscience Engineering faculty?
+* other pioneers at the _technologiepark_?
 * partners within the UGent association (HoGent, Artvelde, Howest)
 * iMinds and iMindsX
 * [Zeus](https://zeus.ugent.be/)
