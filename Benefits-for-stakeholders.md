@@ -67,7 +67,6 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 
 ### Responsibility towards the students
 * better student-professor interaction
-* open webslides support our global commitment
 * this project is in line with the goals of the UGent: _activerend onderwijs_ and _multiperspectivisme_ (see below for a definition)
 
 ### Future educational perspective
@@ -81,6 +80,7 @@ Overall, strategically choosing an open standard allows you to benefit from tool
 ### How to assert the public presence of the UGent
 * free publicity for the UGent
 * increase societal and economic impact
+* open webslides support our global commitment
 * extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
 
 **_activerend onderwijs_**  
