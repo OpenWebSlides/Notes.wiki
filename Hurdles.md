@@ -18,6 +18,7 @@ Note: safety is a recurrent theme here
 - when the course is very diverse, students are less required to actively search for additional material
 - a diversified course might scare students off, instead this diversified material should be rolled out in different phases
 - having a lot of notes sticking to a course at the start of the semester is not a good idea: instead, either directly implement suggestions in the course or discard them when forking a new course for the next year.
+- some students do all the work and the others profit (is that really a problem? is there really a learning benefit?)
 
 ## Hurdles for teachers
 
