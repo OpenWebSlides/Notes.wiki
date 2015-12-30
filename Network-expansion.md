@@ -82,8 +82,13 @@ Our goal is to bring all these people together in a _community of practice_ (CoP
 * [Department of Educational Policy](http://www.ugent.be/en/@@departments?ugentid=CA10) with e.g. Jan Velghe
 * for the Faculty of Psychology and Educational Sciences: [Kris Erauw](https://telefoonboek.ugent.be/en/people/801000928631)
 * for the Faculty of Medicine and Health Sciences: [Leen Aper](http://www.ugent.be/ge/img/faculteit/movingg-groep/medewerkers.htm)
-* other two winners of the competitive funding campaign
 * Hercules project (Alain Verstraete)
 * [Quality of education at the UGent](http://www.ugent.be/nl/univgent/waarvoor-staat-ugent/kwaliteitszorg)
 * onderwijsdirecteurs
 * faculty of [educational sciences](http://www.onderwijskunde.ugent.be/)
+* other two winners of the competitive funding campaign:
+
+Project|Main faculty|Other faculties|Leader
+---|---|---|---
+Ontwerp je eigen interactieve e-book: een educatieve blokkendoos voor lesgevers|Faculty of Law|Faculty of Economics and Business Administration, Political and Social Sciences, Psychology and Educational Sciences|[Prof. Yves Jorens](http://www.law.ugent.be/llm/yves-jorens)
+Knowledge4all|Faculty of Engineering and Architecture|Faculty of Law, Psychology and Educational Sciences, Economics and Business Administration, Medicine and Health Sciences, Political and Social Sciences|[Prof. Lieva Van Langenhove](https://www.linkedin.com/in/lieva-langenhove-57631010)
