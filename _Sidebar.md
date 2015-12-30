@@ -1,4 +1,6 @@
 [Home](https://github.com/OpenWebSlides/Notes/wiki#general-overview-of-the-cocoon-project-wiki)
+* [Project Open Webslides](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/Open%20source%20lesslides%20die%20iedereen%20kan%20delen%20en%20aanpassen.pdf)
+* [Project COCOON](https://github.com/OpenWebSlides/Notes/blob/master/ProjectTexts/COCOON-onderwijsinnovatieproject.pdf)
 * [Problems to solve](https://github.com/OpenWebSlides/Notes/wiki/Problems-we-want-to-solve)
 * [Ideal solution](https://github.com/OpenWebSlides/Notes/wiki/Ideal-solution)
 * [Existing software](https://github.com/OpenWebSlides/Notes/wiki/Existing-software)
