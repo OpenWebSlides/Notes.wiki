@@ -12,6 +12,7 @@
 * open source [GitHub project](https://github.com/openannotation/annotator/) called [Annotator](http://annotatorjs.org/)
 * suite of collaborative web-based annotation tools currently under development at MIT [Annotation Studio](http://www.annotationstudio.org/)
 * quick-and-dirty documentation generator [Docco](http://jashkenas.github.io/docco/) (notes that you add to the slides can be used to generate a textbook draft automatically)
+* more samples are available online, like in this [top 5](http://elearningindustry.com/the-5-best-free-annotation-tools-for-teachers)
 
 Note: is there already a good tool for taking digital notes during the lecture? By having digital notes, students can easily share and compare notes without having to copy notes and figure out each others hand writing. 
 
