@@ -23,7 +23,8 @@ Note: is there already a good tool for annotating video material. This would be 
 
 ## Overviews of tools
 
-* Flemish repository for digital teaching tools [digitale didactiek](http://www.digitaledidactiek.be/)
+* Flemish repository for digital teaching tools [_digitale didactiek_](http://www.digitaledidactiek.be/)
+* List of online tools [_Onderwijstools_](http://www.onderwijstools.be/)
 
 ## Let's radically choose an open format
 
@@ -34,9 +35,13 @@ By using open source software, we are able to make use of the tools that are bei
 
 Gui's for making slides
 
-* switch between slide templates with [reveal.js](http://lab.hakim.se/reveal-js/)
+* switch between slide templates with [reveal.js](http://lab.hakim.se/reveal-js/) (used by Jupyter to make slides)
+* making slides with [IPython](http://www.damian.oquanta.info/posts/make-your-slides-with-ipython.html)
+* make slides that allow for code to run online in the slides with [RISE](https://github.com/damianavila/RISE)
 * visual editor for making slides named [Slides](http://slides.com/)
 * visual editor for making slides named [Shower](http://shwr.me/)
+* visual editor for making slides named [Deck](http://imakewebthings.com/deck.js/)
+* visual editor for making slides named [Impress](https://github.com/impress/impress.js) (this is a very nice [demo](http://impress.github.io/impress.js/#/bored))
 
 On Jupyter notebooks
 
@@ -51,5 +56,6 @@ On Jupyter notebooks
 * is it possible to integrate any of this with CAS and/or Minerva?
 * is it just another app or platform, causing more fragmentation of the course material?
 * some publishers like [O'Reilly](http://shop.oreilly.com/) offer digital courses too
-* video on lessons learned from [teaching programming](https://www.youtube.com/watch?v=1e26rp6qPbA)
+* insightful video on lessons learned from [teaching programming](https://www.youtube.com/watch?v=1e26rp6qPbA)
 * example of [iMindsX course](http://compmatphys.org/) by Stefaan Cottenier 
+* [conversion](http://pandoc.org/) to other formats
