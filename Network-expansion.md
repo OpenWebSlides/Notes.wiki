@@ -77,7 +77,7 @@ These are the people or departments who might be teaching courses with open webs
 And of course we should connect to the students too.
 * students who like to program: [Zeus](https://zeus.ugent.be/)
 * students who like to program: [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
-* Student organizations
+* student organizations
 
 ### UGent partners
 
