@@ -61,7 +61,7 @@ Our goal is to bring these pioneers together in a _community of practice_ (CoP).
 
 ### UGent pioneers 
 
-These are the people or departments who might be teaching courses with open webslides, Jupyter etc.
+These are the people or departments who might be teaching courses with open webslides, Jupyter notebooks etc.
 * other pioneers at [Elis](https://www.elis.ugent.be/en/node/1214) (in particular [Multimedia Lab](http://multimedialab.elis.ugent.be/about))?
 * other pioneers at the Faculty of Bioscience Engineering?
 * other pioneers at the _technologiepark_?
