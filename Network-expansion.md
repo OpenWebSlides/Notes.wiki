@@ -19,9 +19,11 @@ Here is an overview of the partners that we have reached already with the Open W
 <img src="http://jongeacademie.be/wp-content/uploads/cache/2013/10/jonckheere2-opheld1/944548659.jpg" width="100">|Koenraad Jonckheere|assistant professor in northern renaissance and baroque art|Koenraad.Jonckheere@UGent.be|[@koen_jonckheere](https://twitter.com/koen_jonckheere)
 <img src="http://users.ugent.be/~mvalcke/CV/images/V6763.jpg" width="100">|Martin Valcke|professor instructional sciences|Martin.Valcke@UGent.be|[@mvalcke1](https://twitter.com/mvalcke1)
 
-## Overview of all the faculties
+## Faculties
 
-Ideally these are all the faculties we want to reach. Some of them we are already reaching, others can be reached in various ways.
+### Faculties involved in Open Webslides project
+
+Ideally these are all the faculties we want to reach. Some of them we are already reaching, others can be reached in the future.
 
 Already involved:
 * Faculty of Sciences
@@ -38,13 +40,13 @@ Not yet involved:
 * Faculty of Pharmaceutical Sciences
 * Faculty of Political and Social Sciences
 
-## Faculties and topics involved in the Innoversity Challenge
+### Faculties involved in the Innoversity Challenge
 
 Overview of the numbers of ideas submitted to the challenge across faculties.
 
 ![](https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/index.png)
 
-Overview of the topics that have been selected for the first coaching session. Our project certainly covers the first four topics.
+Overview of the topics that have been selected for the first coaching session (December 14-15). Our project certainly covers the first four topics.
 
 * _Crowd_: how can students co-create course material and solutions to their problems?
 * _Democracy_: how can we bring students ans professors together?
