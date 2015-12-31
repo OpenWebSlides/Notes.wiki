@@ -78,7 +78,7 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 * this project is compatible with existing initiatives (to ensure a long-term vision)
 * learning patterns can more easily be mined for research and for evidence-based improvement of education
 
-### How to assert the public presence of the UGent
+### Actively assert the public presence of the UGent
 * free publicity for the UGent
 * increase societal and economic impact
 * open webslides support our global commitment
