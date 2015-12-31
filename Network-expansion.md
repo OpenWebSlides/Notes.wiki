@@ -57,7 +57,7 @@ Overview of the topics that have been selected for the first coaching session (D
 ## Ideas for network expansion
 
 Here is a list of people we think might be interested or who could make a contribution to the project.
-Our goal is to bring all these people together in a _community of practice_ (CoP).
+Our goal is to bring these pioneers together in a _community of practice_ (CoP).
 
 ### UGent pioneers 
 
