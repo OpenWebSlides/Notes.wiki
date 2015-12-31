@@ -5,15 +5,24 @@ Here we list the concerns that have been raised by our network and propose mitig
 ## Hurdles for students
 
 **Overload**
-- Co-creation (especially in large groups) comes at a considerable **moderation cost**.
-> Yes, when provided with a structure as Google Docs, co-creation gets messy when many people are involved. On the other hand, using a well structured platform as GitHub reduces these issues. GitHub is developed to allow for collaboration in a structured and safe way (the authors have to validate any changes make by the contributors and any changes can always be reversed so no information gets lost) .
-- Having an **overload of annotations** sticking to a course at the start of the semester can be overwhelming.
+- Co-creation (especially in large groups) comes at a considerable **moderation cost**.  
+
+> Yes, when provided with a structure as Google Docs, co-creation gets messy when many people are involved. On the other hand, using a well structured platform as GitHub reduces these issues. GitHub is developed to allow for collaboration in a structured and safe way (the authors have to validate any changes make by the contributors and any changes can always be reversed so no information gets lost).
+
+- Having an **overload of annotations** sticking to a course at the start of the semester can be overwhelming.  
+
 > Indeed, although we want to remedy the forum swipes that are currently standard practice we don’t want students to be confronted with an overload of annotations from previous years. Instead, we would advise the author of the course to either integrate suggested changes directly into the course or to discard them when forking the course for the next academic year. Alternatively, the _studentenvereniging_ or any other collective of students could publish their version of the course, including the best remarks, additions and solved questions. Because of the GitHub system, this student version can be merged with the next course provided by the professor to create an up-to-date hybrid version of the course for the coming academic year.
-- It should be clear when the course is **complete**. If the course is changing throughout the semester, how will I know I'm not missing out on anything?
+
+- It should be clear when the course is **complete**. If the course is changing throughout the semester, how will I know I'm not missing out on anything?  
+
 > When using GitHub, the author of the course (e.g. professor or assistant) could choose to fork the official course once at the start of the year and a second time at the end of the lectures. In that way, any changes made throughout the semester can be integrated in the exam material while it remains clear what is part of the course and what is not.
-- A diversified course with extra material might scare students off.
+
+- A diversified course with **extra material** might scare students off.
+
 > The benefit of having various formats such as text, figures, video, code etc. is that you can approach the same content in various ways, which enhances your retention of the material. Ideally you would e.g. read the text on day one, look at the video on day two, and try the code on day three. By spreading out the diverse material across time, you should go through the steepest learning curve. So, students could be guided through the material in a learning trajectory suggested by the professor to optimize their learning.
-- Some students might prefer to **remain passive during** the lectures.
+
+- Some students might prefer to **remain passive** during the lectures.
+
 > Indeed, students are rather used to passively consuming knowledge and active participation might come as a shock and scare students off. (Ruben knows what I’m talking about). The solution is to gradually build up a more active teaching style and teachers might have to be guided in doing this.
 
 
