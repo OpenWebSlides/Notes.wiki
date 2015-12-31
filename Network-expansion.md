@@ -70,7 +70,7 @@ These are the people or departments who might be teaching courses with open webs
 * Stijn Van Hoey, Joris Van den Bossche and Michiel Stock (see our [network of contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)) organized a Jupyter notebook session: who was present?
 * various data-analysis departments across faculties
 * [master in statistical data-analysis](https://sites.google.com/site/mastatugent/) (e.g. contact them via [Olivier Thas](http://biomath.ugent.be/~othas/homepage_of_Olivier_Thas.html))
-* [Peter Dawyndt](http://www.ugent.be/en/people?ugentid=801001355633)
+* [Peter Dawyndt](http://www.ugent.be/en/people?ugentid=801001355633) (teaches programming and computational courses at the Faculty of Sciences)
 * [Jan De Neve](https://www.linkedin.com/in/jan-de-neve-5b042032) (from the Faculty of Bioscience Engineering and teaches statistics in 1st bachelor of psychology)
 * current Latex users?
 
