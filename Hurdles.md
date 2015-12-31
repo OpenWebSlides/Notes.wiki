@@ -1,6 +1,6 @@
 # Hurdles to overcome
 
-Here we list the concerns that have been raised by our network and propose mitigations. Overcoming these hurdles is essential, so we welcome any comments you might have!
+Here we list the concerns that have been raised by our network and propose mitigations. Overcoming these hurdles is essential, so we welcome any comments you might have! We can use this as inspiration for the next coaching session and Q&A too.
 
 ## Hurdles for students
 
@@ -68,29 +68,53 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > On our page on how to [promote](https://github.com/OpenWebSlides/Notes/wiki/Promotion) our proposed tools we detail how we want to support interested professors and assistants by organizing _practical sessions_ and by creating a local support network within the faculty.
 
+- Teachers with little technological expertise might be overwhelmed by **ambassadors that are highly skilled** (such as the pioneers that we are currently bringing together).
 
+> Indeed, we also address this issue on our [promotion](https://github.com/OpenWebSlides/Notes/wiki/Promotion) page. In short, training a teacher with little technical skills might result in a much more convincing and effective ambassador towards the larger population of teachers.
 
+**Changing teaching style**
+- It might be harder to **engage and surprise the students** when the material is already available in advance.
 
-- fear of apparent incompetence (e.g. when slides/course are accessed outside the UGent or even by UGent colleagues; this might be more of a problem for beginning staff who are uncertain about their expertise or when you're required to teach a course outside of your main area of interest.)
+> This is true. Basically, when you put the material online before the course, your lecture should contain new material to keep the students engaged or should focus more on group discussion. Teachers might have to be made aware that using new technology also requires a paradigm shift during the lectures.
+
+- Discussion on the online course should be followed by some **feedback during the lecture** (_terugkoppelingsmomenten_).
+
+> This is indeed part of the paradigm shift during the lectures described above.
+
+**Welcoming input**
+
+- Fear of **losing control** and final responsibility.
+
+> With GitHub this is no problem at all. The professor (and assistants) are the authors of the course and can accept or reject any suggestions by the contributors.
+
+- Teachers don't like to **be judged** on their teaching (especially when it's not their main job and when the feedback is make publicly).
+
+> Unfortunately evaluations are now used as a tool for promotion and not as a tool to improve the courses. Professors are also often annoyed by less positive student feedback, especially because the feedback comes at the end of the year (no remediation possible) and is usually rather vague. With co-creation through GitHub, students can see how the professor takes their feedback into account and small frustrations are easily remedied. This could lead to better evaluations at the end of the year.
+
+- Fear of **perceived incompetence**, e.g. when slides/course are accessed outside the UGent or even by UGent colleagues. This might be more of a problem for young staff who are uncertain about their expertise or when you're required to teach a course outside of your main area of interest.
+
+> We agree that professors will become more vulnerable for critical reviews of the course material. However, our professors are used to going through gruesome peer review procedures where anonymous reviewers bash your cherished new results. Why don't we embrace the same openness to external input when teaching? If professors have survived years of critical reviews on cutting edge material with high personal and financial stakes, than surely they can handle helpful suggestions when little is at stake.
+
+**Disinterest**
+
+- Teachers don't believe in the **relevance of co-creation** by the students (do the students have any valuable input?)
+
+> On our page on how to [promote](https://github.com/OpenWebSlides/Notes/wiki/Promotion) our proposed tools we detail how we want to connect to less intrinsically motivated teachers. In the _information sessions_ professors can exchange ideas about the usefulness of co-creation with our pioneers who have tested the system.
+
+- There are **many different kinds of slides** and slides are used in various ways (e.g., from a set of pictures to illustrate a story to a text-heavy summary of the course). Not all courses will lend themselves to open webslides. is there any territory we are not covering?
+
+> There certainly is. Our goal is not to reach every single professor. If a tool is not useful or when a professor cannot be convinced of the added benefits, it would be unwise to force anyone to make the transition to open webslides or any other tools we propose.
+
 - fear of plagiarism (e.g., slides/course are used by other person without receiving credit)
 - fear of violation of intellectual property laws (e.g., when using material in your course without the necessary references) 
 - perceived loss of possible (monetary) gain (i.e., in case of making the slides public and someone uses your slides, someone is benefiting from you work for free. So they can actually further their career at the expense of you time investment without a clear benefit for you personally.)
-- harder to engage and surprise the students when the material is already available in advance (basically, when you put the material online before the course, your lecture should contain new material to keep the students engaged or should focus more on group discussion)
 - fear of being judged (e.g., will the feedback that is publicly generated by the course affect my evaluation for a promotion? What about the reward structure?)
 - even if their is useful material of other professors online, I just want to make my own course (so what's the point of sharing my slides when the chances are small they will actually be used?)
-- teachers with little technological expertise might be overwhelmed by ambassadors that are highly skilled (as the pioneers that we are currently bringing together). Therefore, training a teacher with little technical skills might result in a much more convincing and effective ambassador towards the larger population of teachers.
 - the solution we offer should not create yet more fragmentation of the course material.
-- teachers don't believe in the relevance of co-creation by the students (do the students have any valuable input?)
-- teachers don't like to be judged on their teaching (especially when it's not their main job)
 - when a GitHub system is tracking the changes made to a course, it doesn't look good when a course is not being updated frequently enough (increased accountability)
-- fear of losing control and final responsibility
-- how to incentivize professors?
-- how to keep your audience engaged when the course material is already online? Actually, the time spent in the auditorium should offer something on top of the course notes. This means it required an additional effort by the professor to diversify the course material or to actively engage with the students. 
-- discussion on the online course should be followed by some feedback during the lecture (_terugkoppelingsmomenten_)
-- the transition from Latex to WebSlides is logical (more dynamic platform), but is there an easy converter?
 - actually there is no need for being scared of intellectual property right infringements. The WebSlides or Jupyter courses are as safe as any other course. the security is not built into the course, it is built into the key to access the course (the CAS system).
-- there are many different kinds of slides and slides are used in various ways (e.g., from a set of pictures to illustrate a story to a text-heavy summary of the course), is there any territory we are not covering?
-- using WebSlides and Annotations will change the structure of the course and the way of teaching. Are you ready for this?
+
+
 
 ### Low implementation cost
 * easy to make, there are a number of GUIs so just pick the one that works best for you
