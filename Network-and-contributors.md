@@ -1,6 +1,6 @@
 # Project network and contributors
 
-## OpenWebSlides project leaders
+## Open Webslides project leaders
 
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
