@@ -59,40 +59,61 @@ Overview of the topics that have been selected for the first coaching session (D
 Here is a list of people we think might be interested or who could make a contribution to the project.
 Our goal is to bring all these people together in a _community of practice_ (CoP).
 
-* various data-analysis departments across faculties 
-* the master in statistical data-analysis (e.g. contact them via Olivier Thas)
-* [Peter Dawyndt](http://www.ugent.be/en/people?ugentid=801001355633)
-* people with expertise in intellectual property law
-* communication experts ([Center for Persuasive Communication](http://www.cepec.ugent.be/members/) and [Research group for Media and ICT (MICT)](http://www.ugent.be/ps/communicatiewetenschappen/en/research/mict/overview.htm) at the Faculty of Political and Social Sciences; David De Wolf (David.DeWolf@UGent.be) and Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie))
-* experts in the spread of digital innovation
-* Stijn, Joris and Michiel organized a Jupyter notebook session: who was present and is planning on using these tools for education?
+### UGent pioneers 
+
+These are the people or departments who might be teaching courses with open webslides, Jupyter etc.
 * other pioneers at [Elis](https://www.elis.ugent.be/en/node/1214) (in particular [Multimedia Lab](http://multimedialab.elis.ugent.be/about))?
-* other pioneers at the Bioscience Engineering faculty?
+* other pioneers at the Faculty of Bioscience Engineering?
 * other pioneers at the _technologiepark_?
-* partners within the UGent association (HoGent, Artvelde, Howest)
-* iMinds and iMindsX
-* [Zeus](https://zeus.ugent.be/)
-* [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
+* Stijn Van Hoey, Joris Van den Bossche and Michiel Stock (see our [network of contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors)) organized a Jupyter notebook session: who was present?
+* various data-analysis departments across faculties
+* [master in statistical data-analysis](https://sites.google.com/site/mastatugent/) (e.g. contact them via [Olivier Thas](http://biomath.ugent.be/~othas/homepage_of_Olivier_Thas.html))
+* [Peter Dawyndt](http://www.ugent.be/en/people?ugentid=801001355633)
+* [Jan De Neve](https://www.linkedin.com/in/jan-de-neve-5b042032) (from the Faculty of Bioscience Engineering and teaches statistics in 1st bachelor of psychology)
+* current Latex users?
+
+And of course we should connect to the students too.
+* students who like to program: [Zeus](https://zeus.ugent.be/)
+* students who like to program: [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
 * Student organizations
-* [Jan De Neve](https://www.linkedin.com/in/jan-de-neve-5b042032) (teaches statistics in 1st bachelor of psychology)
-* [Tijs Rotsaert](https://www.linkedin.com/in/tijs-rotsaert-614b5b60) (PhD student in pedagogy, specialized in peer feedback)
-* target current Latex users?
 
-## Partners within the UGent
+### UGent partners
 
+These are the UGent experts who might be able to contribute to the project by sharing their skills, knowledge and network.
+
+**ICT related**
 * DICT (we will be able to contact DICT through the Innoversity Challenge too, more information should reach us soon)
-* Minerva
+* Minerva team
+
+**Communication related**
+* communication experts: [Center for Persuasive Communication](http://www.cepec.ugent.be/members/) at the Faculty of Political and Social Sciences
+* communication experts: [Research group for Media and ICT (MICT)](http://www.ugent.be/ps/communicatiewetenschappen/en/research/mict/overview.htm) at the Faculty of Political and Social Sciences
+* communication experts: David De Wolf (David.DeWolf@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
+* communication experts: Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
+
+**Education related**
 * [Onderwijsraad](https://www.ugent.be/intranet/nl/bestuur/centraal/onderwijsraad)
 * [Department of Educational Policy](http://www.ugent.be/en/@@departments?ugentid=CA10) with e.g. Jan Velghe
+* for more partners, see [Quality of education at the UGent](http://www.ugent.be/nl/univgent/waarvoor-staat-ugent/kwaliteitszorg)
+* _onderwijsdirecteurs_
 * for the Faculty of Psychology and Educational Sciences: [Kris Erauw](https://telefoonboek.ugent.be/en/people/801000928631)
 * for the Faculty of Medicine and Health Sciences: [Leen Aper](http://www.ugent.be/ge/img/faculteit/movingg-groep/medewerkers.htm)
-* Hercules project (Alain Verstraete)
-* [Quality of education at the UGent](http://www.ugent.be/nl/univgent/waarvoor-staat-ugent/kwaliteitszorg)
-* onderwijsdirecteurs
+* Hercules project (prof. dr. Alain Verstraete, see our [network of contributors](https://github.com/OpenWebSlides/Notes/wiki/Network-and-contributors))
 * faculty of [educational sciences](http://www.onderwijskunde.ugent.be/)
+* [Tijs Rotsaert](https://www.linkedin.com/in/tijs-rotsaert-614b5b60) (PhD student in pedagogy, specialized in peer feedback)
 * other two winners of the competitive funding campaign:
 
 Project|Main faculty|Other faculties|Leader
 ---|---|---|---
 Ontwerp je eigen interactieve e-book: een educatieve blokkendoos voor lesgevers|Faculty of Law|Faculty of Economics and Business Administration, Political and Social Sciences, Psychology and Educational Sciences|[Prof. Yves Jorens](http://www.law.ugent.be/llm/yves-jorens)
 Knowledge4all|Faculty of Engineering and Architecture|Faculty of Law, Psychology and Educational Sciences, Economics and Business Administration, Medicine and Health Sciences, Political and Social Sciences|[Prof. Lieva Van Langenhove](https://www.linkedin.com/in/lieva-langenhove-57631010)
+
+### Partners outside the UGent
+* partners within the UGent association (HoGent, Artvelde, Howest)
+* iMinds and iMindsX
+* other universities
+* society at large
+
+### What are we lacking?
+* experts in the spread of digital innovation
+* educational research (learning analytics)
