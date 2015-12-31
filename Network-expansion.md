@@ -15,7 +15,7 @@ Here is an overview of the partners that we have reached already with the Open W
 <img src="http://www.scripts.ugent.be/sites/default/files/Isabel%20Van%20Driessche_2_klein.jpg" width="100">|Isabel Van Driessche| secretariat of the board of governors, head of the department of inorganic and physical chemistry|Isabel.VanDriessche@UGent.be|[@ivdriess](https://twitter.com/ivdriess)
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAUsAAAAJDNiYzUwM2E4LWZhN2QtNDJjZC04ZGU5LTgxZDdiOTgzYzQzNw.jpg" width="100">|Isabel Verniers |MTI², ECMI, UGent|Isabel.Verniers@mti2.eu|[@IsaVerniers](https://twitter.com/isaverniers)
 <img src="https://pbs.twimg.com/profile_images/2278596809/85egyr9hkycym0nbjx0b_400x400.jpeg" width="100">|Stefan Stremersch|MTI², IESE business school, Erasmus University Rotterdam||[@StStremersch](https://twitter.com/StStremersch)
-<img src="http://www.erim.eur.nl/fileadmin/_processed_/csm_elio-keko_d835a14808.png" width="100">|Elio Keko|PhD candidate at Erasmus School of Economics|keko@ese.eur.nl|[@ElioKeko](https://twitter.com/eliokeko)
+<img src="http://www.erim.eur.nl/fileadmin/_processed_/csm_elio-keko_d835a14808.png" width="100">|Elio Keko|MTI², PhD candidate at Erasmus School of Economics|keko@ese.eur.nl|[@ElioKeko](https://twitter.com/eliokeko)
 <img src="http://jongeacademie.be/wp-content/uploads/cache/2013/10/jonckheere2-opheld1/944548659.jpg" width="100">|Koenraad Jonckheere|assistant professor in northern renaissance and baroque art|Koenraad.Jonckheere@UGent.be|[@koen_jonckheere](https://twitter.com/koen_jonckheere)
 <img src="http://users.ugent.be/~mvalcke/CV/images/V6763.jpg" width="100">|Martin Valcke|professor instructional sciences|Martin.Valcke@UGent.be|[@mvalcke1](https://twitter.com/mvalcke1)
 
