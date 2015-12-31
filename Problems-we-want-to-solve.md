@@ -4,19 +4,19 @@ Below we will list the problems that our three main stakeholders currently face.
 
 ## Problems students experience
 
-### Fragmented courses
+**Fragmented courses**
 * Course material is fragmented across multiple platforms (slides, course text, course notes, external tutorials, articles, lab notes, exercises).
 * This fragmentation is particularly noticeable across courses because each professor uses his/her own favorite platform (external to Minerva).
 
-### Courses are not updated
+**Courses are not updated**
 * The feedback elicited from the students during course and teacher evaluations at the end of the year doesn't lead to visible changes, so why participate?
 * The feedback is rather general, there is little room for nuance or specific remarks.
 * Errors or poorly formulated sections of the course need to be clarified by the students from scratch each year via forums and then at the end of the year the Minerva forum is swiped again or a new Facebook group is created.
 
-### Lacking cooperation technology
+**Lacking cooperation technology**
 * There are few really well organized platforms for group assignments. For example a paragraph or chunk of code was removed a few weeks ago and can't be retrieved.
 
-### Lacking communication technology
+**Lacking communication technology**
 * The fora on Minerva can be a bit of a wall of shame (you can't remove or adjust a comment once it is made).
 * Some students don't dare to post on Minerva out of fear of saying something stupid (you can't post anonymously).
 * Discussion on the course material has largely moved to social media (Facebook), a trend that seems difficult to reverse as these media benefit from high traffic. 
@@ -26,7 +26,7 @@ Below we will list the problems that our three main stakeholders currently face.
 * There is often no possibility of feedback from the teacher (possibly, students are shying away from critical remarks and prefer the comfort of a group of friends to pose questions). 
 * Facebook is awfully distracting during the exams.
 
-### No good search function across courses
+**No good search function across courses**
 * You know a concept or equation was explained in some course from previous years or possibly in another UGent course, but where did I put (my download of) that course? I wish there was a link right here on this page that could take me there... (e.g., basic course in mathematics taught in 1st bachelor). Looking at it from another perspective: why oh why am I learning this abstract stuff? What could it be useful for? I wish there was a link right here on this page that would take me there...(e.g., specialized course in the masters).
 
 
@@ -36,13 +36,13 @@ Below we will list the problems that our three main stakeholders currently face.
 
 ## Problems teachers experience
 
-### Education needs to be more time efficient
+**Education needs to be more time efficient**
 * Professors and teaching postdoctoral researchers are mainly rewarded for their publications, not for their teaching. So they want to waste as little time as possible.
 * Keeping a course up to date is no priority.
 * High amount of emails from students clutter up the inbox.
 * When sending question emails, students often fail to specify on what particular part of the course they have a question.
 
-### Teaching evaluations
+**Teaching evaluations**
 * Feedback from the students only arrives at the end of the year when it's already too late.
 * Feedback is an evaluation tool for career progress, rather than for course improvement.
 * Student feedback is collected in a nonspecific way, so it is not clear what parts of the course should be adjusted.
@@ -53,17 +53,17 @@ Below we will list the problems that our three main stakeholders currently face.
 
 ## Problems the UGent experiences
 
-### Responsibility towards the students
+**Responsibility towards the students**
 * How to provide students with transferable skills and 21st century citizenship?
 * How to achieve _activerend onderwijs_ and _multiperspectivisme_? (two goals of the UGent)
 
-### Future educational perspective
+**Future educational perspective**
 * How to stay relevant and promote the UGent as an innovative educator in 21st century education?
 * How to respond to MOOCs (Massive Online Open Courses)?
 * Own technology can't compete with Facebook because Facebook simply has more traffic and hence, the conversation moves there.
 * The UGent offers a lot of educational tools but most professors don't use them, while there is a large demand from the students (e.g., response technology during the courses, online learning trajectories).
 
-### How to assert the public presence of the UGent
+**How to assert the public presence of the UGent**
 * How can the UGent increase the visibility of its expertise in education and research?
 * How to attract collaborations with the public and private sector?
 
