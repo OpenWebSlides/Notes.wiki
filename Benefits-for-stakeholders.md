@@ -14,28 +14,28 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 
 ## Benefits for students
 
-### Overarching goals
+**Overarching goals**
 * 21st century skills
 * open is the default mindset 
 
-### No more fragmented courses
+**No more fragmented courses**
 * integrated course material with embedded media, code etc.
 
-### Courses are updated
+**Courses are updated**
 * better courses because feedback from the students can easily be implemented (no more information loss through forum swipes)
 * feedback and input of students is actually used
 
-### Cooperation technology
+**Cooperation technology**
 * group assignments receive the necessary infrastructure that facilitates communication
 
-### Communication technology
+**Communication technology**
 * conversation is structured on top of the course
 * conversation is drawn away from Facebook (but if you want to stay there, you can use our URLs to refer to specific parts of the course)
 
-### Search function
+**Search function**
 * webslides are searchable like webpages
 
-### Bonus benefits
+**Bonus benefits**
 * courses and slides can be read on any device (mobile)
 * layout of the slides can be altered (e.g. print-friendly layout)
 * by choosing an open standard, the students are able to customize the course material
@@ -43,22 +43,22 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 
 ## Benefits for teachers
 
-### Education becomes more time efficient
+**Education becomes more time efficient**
 * professors and assistants can more easily update the course (no more integrating of multiple altered copies across assistants)
 * with one mouse click, professors can validate or discard corrections or alterations suggested by the students or assistants (students are putting in the effort of clarifying difficult parts of the course together anyway, so why not use this material?)
 * the course keeps growing spontaneously and remains up-to-date throughout the years (it doesn't need to be perfect from the start)
 * answer a question only once by validating suggestions, and reduce your inbox overload in following years
 
-### Useful teaching evaluations
+**Useful teaching evaluations**
 * professors are provided with direct student feedback
 * evaluation goes in two directions (misconceptions can be clarified)
 
-### When slides are shared openly
+**When slides are shared openly**
 * increased international visibility
 * feedback from the outside reaches the course
 * for postdoctoral researchers: open webslides form a handy extension of your CV
 
-### Bonus benefits
+**Bonus benefits**
 * no more problems with multimedia during the lectures, all media is embedded
 * no more wasting time on layout, instead focus on structure
 * easy to reuse slides in multiple presentations because the content (structure) and the layout are separate
@@ -66,11 +66,11 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 
 ## Benefits for UGent
 
-### Responsibility towards the students
+**Responsibility towards the students**
 * better student-professor interaction
 * this project is in line with the goals of the UGent: _activerend onderwijs_ and _multiperspectivisme_ (see below for a definition)
 
-### Future educational perspective
+**Future educational perspective**
 * co-creation is all the new hype
 * UGent can promote itself as an innovative university
 * UGent supports the grass-roots initiatives taken by its professors
@@ -78,20 +78,20 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 * this project is compatible with existing initiatives (to ensure a long-term vision)
 * learning patterns can more easily be mined for research and for evidence-based improvement of education
 
-### Actively assert the public presence of the UGent
+**Actively assert the public presence of the UGent**
 * free publicity for the UGent
 * increase societal and economic impact
 * open webslides support our global commitment
 * extremely easy to make UGent templates (_huisstijl_) that can automatically be updated without any effort
 
-**_activerend onderwijs_**  
+_activerend onderwijs_  
 > * ICT tools should benefit communication skills  
 > * students should acquire skills in shaping their own learning trajectory (lifelong learning objective)  
 > * UGent has not clarified the methodologies to implement _activerend onderwijs_ (e.g. blended learning and flipped classrooms)
 > * students might prefer to stay passive
 > * important to make participation part of the student evaluation
 
-**_multiperspectivisme_**  
+_multiperspectivisme_  
 > * link course to parts of other courses
 > * create courses that integrate skills from other courses
 > * provide room for students to choose courses from other faculties (minor, major, elective course, basic courses across faculties in 1st bachelor)
