@@ -8,6 +8,7 @@
 <img src="https://pbs.twimg.com/profile_images/674694446827618304/d2oDqqTu_400x400.jpg" width="100">|[Esther De Loof](https://www.linkedin.com/in/esther-de-loof-00035633)|Faculty of Psychology and Educational Sciences|FWO PhD candidate|investigates the neuroscience of learning, learning analytics|Esther.DeLoof@ugent.be|[@EstherDeLoof](https://twitter.com/estherdeloof)
 <img src="https://github.com/RubenVerborgh/InnoversityChallenge/blob/gh-pages/images/Bram.png" width="100">|[Bram De Jaegher](https://twitter.com/bramdejaegher)|Faculty of Bioscience Engineering|2nd master student|tech-savvy student with user experience|Bram.DeJaegher@ugent.be|[@BramDeJaegher](https://twitter.com/bramdejaegher)
 <img src="https://pbs.twimg.com/profile_images/674888811130695680/AIbEQLvi_400x400.jpg" width="100">|[Myrtle Verhaeven](https://www.linkedin.com/in/myrtle-verhaeven-a590b487)|Faculty of Bioscience Engineering & Faculty of Sciences|PhD candidate|our user experience expert with a focus on all end users|Myrtle.Verhaeven@ugent.be|[@MyrtleVerhaeven](https://twitter.com/myrtleverhaeven)
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAToAAAAJGY5OGNlNWY3LWQyZWItNDAwYy04M2Y0LTdmNDhmOGU5NDJjZg.jpg" width="100">|[Raphaël Caluwé](https://be.linkedin.com/in/raphaël-caluwé-ab1631111/en)|Faculty of Law|2nd master student|our intellectual property law specialist|raphael.caluwe@ugent.be|[]()
 
 ## COCOON project leaders
 
@@ -44,7 +45,6 @@
  |Name|Faculty|Position|Contribution|Email|Twitter
 ---|---|---|---|---|---|---
 <img src="http://www.law.ugent.be/fli/user/images/user72.png" width="100">|[Simon Geiregat](http://www.geiregat.net/en/)|Faculty of Law|PhD candidate|PhD on copyrights on the Internet, KU Leuven Advanced Master in Intellectual Property Rights and ICT Law|Simon.Geiregat@ugent.be|[@simongeiregat](https://twitter.com/simongeiregat)
-<img src="https://github.com/OpenWebSlides/OpenWebSlides.github.io/blob/master/images/Raphael.png" width="100">|[Raphaël Caluwé]()|Faculty of Law|2nd master student|specializes in contract law, intellectual property law|raphael.caluwe@ugent.be|[]()
 <img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|2nd master student|specializes in corporate law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
 <img src="http://www.law.ugent.be/fli/user/images/user21.png" width="100">|[Hendrik Van Hees](http://www.law.ugent.be/fli/staff/staff.php?staffid=21)|Faculty of Law|Professor|teaches intellectual property law|hendrik.vanhees@ugent.be |[ ]()
 
