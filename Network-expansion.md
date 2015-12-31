@@ -26,19 +26,19 @@ Here is an overview of the partners that we have reached already with the Open W
 Ideally these are all the faculties we want to reach. Some of them we are already reaching, others can be reached in the future.
 
 Already involved:
-* Faculty of Sciences
-* Faculty of Law
-* Faculty of Medicine and Health Sciences
 * Faculty of Engineering and Architecture
 * Faculty of Psychology and Educational Sciences
 * Faculty of Bioscience Engineering
+* Faculty of Medicine and Health Sciences
+* Faculty of Sciences
+* Faculty of Law
 
 Not yet involved:
+* Faculty of Political and Social Sciences
 * Faculty of Arts and Philosophy
 * Faculty of Economics and Business Administration
 * Faculty of Veterinary Medicine
 * Faculty of Pharmaceutical Sciences
-* Faculty of Political and Social Sciences
 
 ### Faculties involved in the Innoversity Challenge
 
