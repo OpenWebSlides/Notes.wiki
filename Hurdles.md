@@ -39,34 +39,18 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > On our platform, students can opt to stay anonymous, even when the course is hidden behind a CAS login system. Also, even when not anonymous, you can remove or correct any comments you made. This prevents the forums of becoming a _wall of shame_ or overly cluttered.
 
+**Balance between support and autonomy**
+- When the course is very diverse, students are **less required to actively search** for additional material and this could reduce their retention of the material.
 
-***
+> This is partly true. Yes, when a lot of information is provided students will be less required to develop the essential skills of looking up information. On the other hand, the first goals of open webslides is to embed interactive material directly into the course instead of having it spread out across multiple formats and documents. So our approach merely frees up time spent on switching between existing documents, which is no reason for concern. The second goal is allowing students to add relevant material (such as external sources) to the course, which actively encourages students to go out and find additional material. Lastly, students can link to relevant parts of other courses, enhancing the integration of knowledge across courses which is hard to achieve otherwise.
 
-# Hurdles to overcome
+- Some students do all the work and the **others profit**. 
 
-Note: safety is a recurrent theme here
+> This is actually an illusion. the students who are doing most of the work will also have the steepest learning curve, so their benefits are evident. Students who choose to feed off of input from  others will have a reduced learning benefit. Also, this is a typical situation encountered when collaborating in a large team and dealing with these issues is part of the 21st century skills students should adopt.
 
-## Hurdles for students
+- How to achieve a balance between offering opportunities and allowing students to shape their own learning trajectory?
 
-- fear of saying something stupid (maybe the student would prefer to remain anonymous or use a different user name)
-- fear of the technical requirements
-- co-creation (especially in large groups) comes at a considerable moderation cost
-- students might still prefer to make their course notes by hand, preventing a lot of notes and feedback from reaching the platform
-- the solution we offer should not create yet more fragmentation of the course material.
-- the solution we offer should actually benefit the students, but do they really experience these benefits? (often, the best study methods are actually the ones you feel worse about as a student)
-- social media still gets the most traffic, how will we be able to get the conversation on social media back to the course (is this even our objective or do we want to go towards a sort of integration)
-- it should be clear when the course is complete (if the course is changing throughout the semester, how will I know I'm not missing out on anything?)
-- balance between incentivizing the students and undermining their intrinsic motivation
-- balance between offering opportunities and allowing students to shape their own learning trajectory
-- some students might prefer to remain passive during the lectures, so a more active teaching style might require a gradual build-up 
-- when the course is very diverse, students are less required to actively search for additional material
-- a diversified course might scare students off, instead this diversified material should be rolled out in different phases
-- having a lot of notes sticking to a course at the start of the semester is not a good idea: instead, either directly implement suggestions in the course or discard them when forking a new course for the next year.
-- some students do all the work and the others profit (is that really a problem? is there really a learning benefit?)
-
-* everything we offer is optional, there is no pressure
-* there are a number of tutorials and online support to help you get started as well as nice gui's
-* by forking the course you can make alterations without any consequences when making an error
+> Actually, the only thing open webslides and GitHub provide is the basic course content and a good structure for adjusting the material. Apart from that, students are free to shape their own trajectory. However, professors should be challenged to think about how they want to structure the course and whether or not they want to reinforce active participation. 
 
 ## Hurdles for teachers
 
