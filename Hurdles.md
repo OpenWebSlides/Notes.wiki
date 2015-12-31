@@ -66,7 +66,7 @@ Here we list the concerns that have been raised by our network and propose mitig
 **Technical skills**
 - Fear of **technical requirements**.
 
-> On our page on how to [promote](https://github.com/OpenWebSlides/Notes/wiki/Promotion) our proposed tools we detail how we want to support interested professors and assistants by organizing _practical sessions_ and by creating a local support network within the faculty.
+> On our page on how to [promote](https://github.com/OpenWebSlides/Notes/wiki/Promotion) our proposed tools we detail how we want to support interested professors and assistants by organizing _practical sessions_ and by creating a local support network within the faculty. Also, there are a number of highly intuitive GUIs to make open webslides just like powerpoint slides (but better of course). See our page on [existing software and tools page](https://github.com/OpenWebSlides/Notes/wiki/Existing-software) for examples. Also, by choosing to work with open-source software, you can rely on demos and tutorials that are available on the internet without having to make everything yourself. 
 
 - Teachers with little technological expertise might be overwhelmed by **ambassadors that are highly skilled** (such as the pioneers that we are currently bringing together).
 
@@ -85,7 +85,7 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 - Fear of **losing control** and final responsibility.
 
-> With GitHub this is no problem at all. The professor (and assistants) are the authors of the course and can accept or reject any suggestions by the contributors.
+> With GitHub this is no problem at all. The professor (and assistants) are the authors of the course and can accept or reject any suggestions by the contributors. Also, GitHub works decentralized: the slides are yours, and you can place them on any platform that you want.
 
 - Teachers don't like to **be judged** on their teaching (especially when it's not their main job and when the feedback is make publicly).
 
@@ -94,6 +94,10 @@ Here we list the concerns that have been raised by our network and propose mitig
 - Fear of **perceived incompetence**, e.g. when slides/course are accessed outside the UGent or even by UGent colleagues. This might be more of a problem for young staff who are uncertain about their expertise or when you're required to teach a course outside of your main area of interest.
 
 > We agree that professors will become more vulnerable for critical reviews of the course material. However, our professors are used to going through gruesome peer review procedures where anonymous reviewers bash your cherished new results. Why don't we embrace the same openness to external input when teaching? If professors have survived years of critical reviews on cutting edge material with high personal and financial stakes, than surely they can handle helpful suggestions when little is at stake.
+
+- **Increased accountability**: when a GitHub system is tracking the changes made to a course, it doesn't look good when a course is not being updated frequently enough.
+
+> Indeed, but the alternative is no updates at all, at least you can show you are open to suggestions.
 
 **Disinterest**
 
@@ -107,25 +111,13 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 **Making courses public**
 
-- Fear of violation of intellectual property laws (e.g., when using material in your course without the necessary references).
+- Fear of **violating intellectual property laws** (e.g., when using material in your course without the necessary references).
 
 > It might be a good idea to provide teachers with a brief description of what they can and cannot do in order to avoid IP law infringements. We are currently exploring this issue with some experts.
 
-- Fear of plagiarism and perceived loss of possible (monetary) gain. For example, when slides/courses are used by another person without giving you credit. Other people can actually further their career at the expense of you time investment without a clear benefit for you personally.
+- Fear of **plagiarism** and perceived loss of possible (monetary) gain. For example, when slides/courses are used by another person without giving you credit. Other people can actually further their career at the expense of you time investment without a clear benefit for you personally.
 
 > Note that making your material public is optional, although we think it could have many benefits. This is a legitimate concern that equally applies for any course material you place on Minerva (or more generally behind the CAS login system). Anyone who can get a login can download material and put it online on other sites. Actually there is no need for being especially scared of intellectual property right infringements when using open webslides or Jupyter notebooks compared to e.g. powerpoint. They are as safe as any other platform: the security is not built into the course material, it is built into the key to access the UGent paltform (the CAS system). In addition, by putting your slides/course online through open webslides you can more easily claim your material because it can easily be traced back to your e.g. GitHub account that includes your entire history of making and editing the course. Also, when people are stealing your material because it is that good, you can brag about it on Twitter (or call your lawyer when the _terms and conditions_ (_algemene voorwaarden_) have been violated).
-
-
-
-### Low implementation cost
-* easy to make, there are a number of GUIs so just pick the one that works best for you
-* a community of practice (CoP) provides the necessary support for pioneers and second wave users
-* actually most of the tools already exist, we only need a network of inspiration
-* by opting to use open source material, you can use demo's that are already available online (no need to create everything yourself)
-* benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
-* GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
-
-By using open source software, we are able to make use of the tools that are being developed elsewhere.
 
 ## Hurdles for the UGent
 
