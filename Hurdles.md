@@ -126,7 +126,7 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > This is a very legitimate concern and we are confident that we are not making the mistake of making just another app. The GitHub platform we want to use is a widely adopted platform that is highly flexible. By opting to use HTML as the basis for our courses, we allow any future tools freely available on the internet to be compatible with our course. Students might even start using tools we currently cannot foresee, thus spontaneously improving our format. Also, a worldwide community of users helps building the platform so the UGent is not responsible for keeping it up to date.
 
-- Currently, we have **two components** that we like: the annotations on the one hand and the versatile courses on the other hand (open webslides and Jupyter notebooks). However, as of yet there is no good implementation that connects the two.
+- Currently, we have **two components** that we like: the annotations on the one hand and the versatile courses on the other hand (open webslides and Jupyter notebooks). However, as of yet there is no good implementation that connects the two. We also lack a good tool for taking digital notes during the lecture.
 
 > Any inspiration is welcome at our [existing software and tools page](https://github.com/OpenWebSlides/Notes/wiki/Existing-software). There is already a GitHub project that focuses on annotations called [Annotator](http://annotatorjs.org/). This might be an interesting project to develop in order to get good annotations on open webslides. Maybe we can use the COCOON funds to customize this tool?
 
@@ -144,6 +144,22 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > We are a knowledge institute with expertise in education. Why not mine the activity of students on an online course to see how we can improve their learning? Let's use the valuable data that we already have or could be collecting (given a good ethical framework).
 
+- Will open webslides and open Jupyter notebook courses lead to **external input and development**?
+
+> It is a remarkable finding that teachers rather make their own course instead of using a course freely offered by one of their colleagues. Is there anything we can learn from past experiences?
+
 **Intellectual property issues**
 
 > We are currently gathering UGent expertise on IP law to assess any possible issues and figure out how to solve them.
+
+**Incentives**
+
+Note that everything we offer is optional, there is no pressure.
+
+- Is it **necessary** to incentivize students and professors in some way.
+
+> On the one hand, we hope that the tools we propose naturally bring benefits to the students and professors. When intrinsic motivation is present it is not advisable to give an additional incentive as this undermines the intrinsic motivation. On the other hand, when professors and students put in additional effort we should encourage them. Maybe providing them with the necessary support and feeding their natural curiosity is enough? For example, at the [mastat](https://sites.google.com/site/mastatugent/) the professors organize a cheese and wine evening at the end of the year in order to get some student feedback for next year. This is a very good example of how both parties can be rewarded for their efforts in a noncompetitive way.
+
+- The **best learning strategies** are the ones that make you feel worst.
+
+> Learning is painful and therefore students usually prefer learning strategies that are sub-optimal (they mainly give you the illusion of mastery). Distributed training and rewarding your progress are handy tools for tackling this natural tendency. Can we incorporate this in our courses in some way? Can we make our students experience their progress?
