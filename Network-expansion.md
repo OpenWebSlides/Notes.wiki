@@ -49,7 +49,7 @@ Overview of the numbers of ideas submitted to the challenge across faculties.
 Overview of the topics that have been selected for the first coaching session (December 14-15). Our project certainly covers the first four topics.
 
 * _Crowd_: how can students co-create course material and solutions to their problems?
-* _Democracy_: how can we bring students ans professors together?
+* _Democracy_: how can we bring students and professors together?
 * _Audiovisual_: how can we provide the necessary audiovisual support for teaching/learning?
 * _Dual learning_: how can we bring the Ghent community closer together?
 * _Marketplace_: how do we install a market where competences, skills and knowledge can be traded?
