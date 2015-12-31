@@ -1,6 +1,6 @@
 # Promotion
 
-The main goal of the project is to connect pioneers at the UGent in a community of practice (CoP) and to share our experiences with our colleagues. 
+The main goal of the project is to connect pioneers at the UGent in a community of practice (CoP), monitor their experiences, help out where possible and to subsequently share our experiences with a growing number of colleagues. 
 
 ## Explore who to communicate to in what way
 
