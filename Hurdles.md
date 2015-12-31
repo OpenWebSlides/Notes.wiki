@@ -28,7 +28,7 @@ Here we list the concerns that have been raised by our network and propose mitig
 **Technical skills**
 - Fear of the **technical requirements**, especially for students from the [alfa and gamma faculties]( https://cage.ugent.be/~gvernaev/uni.nl.html). 
 
-> Using GitHub might indeed require some programming skills. However, because we are using open source software, there are a number of great [GitHub guides]( https://guides.github.com/) that are available online. Also, students equally have to find their way on other platforms so any platform will come at an initial learning cost.
+> Using GitHub might indeed require some programming skills. However, because we are using open source software, there are a number of great [GitHub guides]( https://guides.github.com/) that are available online. Also, students equally have to find their way on other platforms so any platform will come at an initial learning cost. Lastly, by forking a course on GitHub you create your own private version of the course, so you can go ahead and try anything and make mistakes without any consequences.
 
 **Social pressure**
 - Social media still gets the most traffic, how will we be able to get the conversation on **social media** back to the course?
@@ -121,12 +121,29 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 ## Hurdles for the UGent
 
-- intellectual property issues
-- due to cuts in budgets, the existing networks of expertise between the UGent and its partners (e.g. Artevelde Hogeschool) have come to a stop. Now we're on our own again.
+**ICT hurdles**
+- Increased ICT possibilities lead to material fragmentation. Will this be **just another app** that causes yet more fragmentation and that is difficult to maintain or will soon be replaced by yet another tool?
 
-## Other hurdles
+> This is a very legitimate concern and we are confident that we are not making the mistake of making just another app. The GitHub platform we want to use is a widely adopted platform that is highly flexible. By opting to use HTML as the basis for our courses, we allow any future tools freely available on the internet to be compatible with our course. Students might even start using tools we currently cannot foresee, thus spontaneously improving our format. Also, a worldwide community of users helps building the platform so the UGent is not responsible for keeping it up to date.
 
-- currently, we have two components that we like: the annotations on the one hand and the versatile courses on the other hand. However, as of yet there is no good implementation that connects the two.
-- increased ICT possibilities lead to material fragmentation
-- increased ICT possibilities still need to be used in a way that makes educational sense (e.g., delay feedback as much as little as possible, engage students actively (watching a video instead of reading a text is not necessarily an activity))
-- keep balance between providing students with opportunities and allowing them to shape their own learning strategies (autonomy)
+- Currently, we have **two components** that we like: the annotations on the one hand and the versatile courses on the other hand (open webslides and Jupyter notebooks). However, as of yet there is no good implementation that connects the two.
+
+> Any inspiration is welcome at our [existing software and tools page](https://github.com/OpenWebSlides/Notes/wiki/Existing-software). There is already a GitHub project that focuses on annotations called [Annotator](http://annotatorjs.org/). This might be an interesting project to develop in order to get good annotations on open webslides. Maybe we can use the COCOON funds to customize this tool?
+
+- Due to cuts in budgets, the existing **networks of expertise** composed of the UGent and its partners (e.g. Artevelde Hogeschool, HoGent and Howest) have come to a stop. Now we're on our own again when it comes down to educational innovation.
+
+> We are already in close communication with the blended learning team at Artevelde and plan on reaching out to the other partners as well. 
+
+**Educational hurdles**
+
+- Increased ICT possibilities still need to be **used in a way that makes educational sense**. 
+
+> For example, delay feedback as little as possible, engage students actively through dialogue and interaction (watching a video instead of reading a text is not necessarily an activity). The new ICT tools allow for some interesting educational tweaks that can boost learning, but professors need to be aware of them. This information could be disseminated in the expertise and training network we want to develop. 
+
+- Keep **educational research** in mind when creating teaching platforms.
+
+> We are a knowledge institute with expertise in education. Why not mine the activity of students on an online course to see how we can improve their learning? Let's use the valuable data that we already have or could be collecting (given a good ethical framework).
+
+**Intellectual property issues**
+
+> We are currently gathering UGent expertise on IP law to assess any possible issues and figure out how to solve them.
