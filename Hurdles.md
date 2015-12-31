@@ -87,7 +87,7 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > With GitHub this is no problem at all. The professor (and assistants) are the authors of the course and can accept or reject any suggestions by the contributors. Also, GitHub works decentralized: the slides are yours, and you can place them on any platform that you want.
 
-- Teachers don't like to **be judged** on their teaching (especially when it's not their main job and when the feedback is make publicly).
+- Teachers don't like **being judged** on their teaching (especially when it's not their main job and when the feedback is make publicly).
 
 > Unfortunately evaluations are now used as a tool for promotion and not as a tool to improve the courses. Professors are also often annoyed by less positive student feedback, especially because the feedback comes at the end of the year (no remediation possible) and is usually rather vague. With co-creation through GitHub, students can see how the professor takes their feedback into account and small frustrations are easily remedied. This could lead to better evaluations at the end of the year.
 
