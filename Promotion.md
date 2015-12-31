@@ -4,7 +4,7 @@ The main goal of the project is to connect pioneers at the UGent in a community 
 
 ## Explore who to communicate to in what way
 
-Researchers at Artevelde have differentiated three professor profiles related to using blended courses ([article](http://www.themahogeronderwijs.org/assets/2015-1/De-docent-als-sleutelfiguur-bij-blended-learning.pdf)). There are three types of professors that can be differentiated using a questionnaire:  
+Researchers at Artevelde have differentiated three professor profiles related to using blended learning courses ([article](http://www.themahogeronderwijs.org/assets/2015-1/De-docent-als-sleutelfiguur-bij-blended-learning.pdf)). There are three types of professors that can be differentiated using a questionnaire:  
 > 1. those who are enthusiastic, dare to give it a try and have sufficient skills,  
 > 2. those who see the advantages, initially dare but risk giving up due to limited skills,   
 > 3. those who are not interested and lack even the basic skills.   
