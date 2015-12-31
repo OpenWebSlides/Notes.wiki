@@ -1,9 +1,8 @@
 # Network expansion
 
-Here is some information on the interplay between the OpenWebSlides and the COCOON project.
-Plus an overview of who we want to reach with our ideas.
+Here is an overview of the partners that we have reached already with the Open Webslides and COCOON project and who we want to reach in the future.
 
-## Members of the Innoversity Challenge jury of both coaching sessions in December
+## Innoversity Challenge jury (December)
  |Name|Function|Email|Twitter
 ---|---|---|---|---
 <img src="https://pbs.twimg.com/profile_images/3564170273/f4494ae7c403a1d815ab1f9e9ebae68f_400x400.jpeg" width="100">|Anne De Paepe| rector| rector@UGent.be| [@anne_depaepe](https://twitter.com/anne_depaepe)
