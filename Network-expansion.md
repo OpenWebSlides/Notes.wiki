@@ -54,6 +54,8 @@ Overview of the topics that have been selected for the first coaching session (D
 * _Dual learning_: how can we bring the Ghent community closer together?
 * _Marketplace_: how do we install a market where competences, skills and knowledge can be traded?
 
+Source: [Innoversity Challenge](http://innoversity-challenge.be/)
+
 ## Ideas for network expansion
 
 Here is a list of people we think might be interested or who could make a contribution to the project.
