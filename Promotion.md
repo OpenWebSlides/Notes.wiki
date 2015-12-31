@@ -14,6 +14,13 @@ For each of these three profiles, they have developed a trajectory:
 > 2. a combination of _inspiration sessions_ and _practical sessions_ is organized in small groups within a faculty (i.e., create a local network to tackle practical problems along the way) and supported by an expert user,  
 > 3. professors are first informed about the benefits and possibilities in an _information session_ and later can get started in a _practical sessions_ with intensive personal guidance.  
 
+### Strategies for spreading the word among professors
+
+* Start with a CoP and encourage related courses to follow. For example, a course that builds upon your own course or that precedes your course in the curriculum (you'll be able to reap the benefits from more fluent transitions between your course and related courses).
+* Alternatively, if the CoP exclusively contains highly skilled IT-experts, this might alienate professors that are less tech-savvy. For that group of professors the ideal ambassador is a colleague who has no IT-background. For example, the blended learning team at Artevelde guided the bio-esthetics group (make-up etc.) in creating a blended learning environment and subsequently used that course to demonstrate the feasibility of their project.
+* include a module on our tools in the _docententraining_ (or _doctoral schools_ or _permanente vorming_)
+* create a starters manual or brochure
+
 ## Student considerations
 * probe student experience via focus groups and questionnaires 
 * how large is the population of students who  
@@ -23,14 +30,7 @@ For each of these three profiles, they have developed a trajectory:
 * is incentivizing needed or does it suffice to play into the natural needs of students and professors (could undermine intrinsic motivation)?
 * Guide students in learning how to use GitHub by actively using it during the lectures. Every lecture should start with a Git clone.
 
-## Strategies for spreading the word among professors
-
-* Start with a CoP and encourage related courses to follow. For example, a course that builds upon your own course or that precedes your course in the curriculum (you'll be able to reap the benefits from more fluent transitions between your course and related courses).
-* Alternatively, if the CoP exclusively contains highly skilled IT-experts, this might alienate professors that are less tech-savvy. For that group of professors the ideal ambassador is a colleague who has no IT-background. For example, the blended learning team at Artevelde guided the bio-esthetics group (make-up etc.) in creating a blended learning environment and subsequently used that course to demonstrate the feasibility of their project.
-
 ## Tools for spreading the word
 
-* include a module on our tools in the _docententraining_ (or _doctoral schools_ or _permanente vorming_)
-* create a starters manual or brochure
 * scientific publication
 * explain something in a one minute video: [Story me](http://www.storyme.com/)
