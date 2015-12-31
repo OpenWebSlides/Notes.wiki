@@ -48,13 +48,29 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > This is actually an illusion. the students who are doing most of the work will also have the steepest learning curve, so their benefits are evident. Students who choose to feed off of input from  others will have a reduced learning benefit. Also, this is a typical situation encountered when collaborating in a large team and dealing with these issues is part of the 21st century skills students should adopt.
 
-- How to achieve a balance between offering opportunities and allowing students to shape their own learning trajectory?
+- How to achieve a balance between offering opportunities and allowing students to shape their **own learning trajectory**?
 
 > Actually, the only thing open webslides and GitHub provide is the basic course content and a good structure for adjusting the material. Apart from that, students are free to shape their own trajectory. However, professors should be challenged to think about how they want to structure the course and whether or not they want to reinforce active participation. 
 
 ## Hurdles for teachers
 
-- fear of the technical requirements
+**Time pressure**
+- Are there ways to facilitate **conversion** from e.g. powerpoint or latex to webslides?
+
+> Yes there are, see our [existing software and tools page](https://github.com/OpenWebSlides/Notes/wiki/Existing-software) for examples. However, note that it is very hard for any program to digest and reproduce the graphical layout of powerpoint in another format. So while you might be able to recuperate your text, you will have to fine-tune the layout. In addition, it would be a pity if you only use open webslides like powerpoint slides without harnessing their full potential. With latex, this should be less of a problem.
+
+- Dealing with the input of the students is **time-consuming**.
+
+> With the existing software platforms used it is indeed time-consuming. For example you receive an email from a student stating "op page xxx paragraph xxx I don't understand xxx" and you have to search the book and start looking up the page... Or even worse, students don't detail where their question is located in the course. With a GitHub system it becomes much easier to click trough the suggested changes and either accept them or reply to the commit explaining why you don't accept the suggestion.
+
+**Technical skills**
+- Fear of **technical requirements**.
+
+> On our page on how to [promote](https://github.com/OpenWebSlides/Notes/wiki/Promotion) our proposed tools we detail how we want to support interested professors and assistants by organizing _practical sessions_ and by creating a local support network within the faculty.
+
+
+
+
 - fear of apparent incompetence (e.g. when slides/course are accessed outside the UGent or even by UGent colleagues; this might be more of a problem for beginning staff who are uncertain about their expertise or when you're required to teach a course outside of your main area of interest.)
 - fear of plagiarism (e.g., slides/course are used by other person without receiving credit)
 - fear of violation of intellectual property laws (e.g., when using material in your course without the necessary references) 
@@ -67,13 +83,11 @@ Here we list the concerns that have been raised by our network and propose mitig
 - teachers don't believe in the relevance of co-creation by the students (do the students have any valuable input?)
 - teachers don't like to be judged on their teaching (especially when it's not their main job)
 - when a GitHub system is tracking the changes made to a course, it doesn't look good when a course is not being updated frequently enough (increased accountability)
-- dealing with the input of the students is time-consuming 
 - fear of losing control and final responsibility
 - how to incentivize professors?
 - how to keep your audience engaged when the course material is already online? Actually, the time spent in the auditorium should offer something on top of the course notes. This means it required an additional effort by the professor to diversify the course material or to actively engage with the students. 
 - discussion on the online course should be followed by some feedback during the lecture (_terugkoppelingsmomenten_)
 - the transition from Latex to WebSlides is logical (more dynamic platform), but is there an easy converter?
-- are there any other ways to facilitate conversion from e.g. powerpoint to WebSlides (hard because of the graphical layout)
 - actually there is no need for being scared of intellectual property right infringements. The WebSlides or Jupyter courses are as safe as any other course. the security is not built into the course, it is built into the key to access the course (the CAS system).
 - there are many different kinds of slides and slides are used in various ways (e.g., from a set of pictures to illustrate a story to a text-heavy summary of the course), is there any territory we are not covering?
 - using WebSlides and Annotations will change the structure of the course and the way of teaching. Are you ready for this?
