@@ -25,6 +25,20 @@ Here we list the concerns that have been raised by our network and propose mitig
 
 > Indeed, students are rather used to passively consuming knowledge and active participation might come as a shock and scare students off. (Ruben knows what I’m talking about). The solution is to gradually build up a more active teaching style and teachers might have to be guided in doing this.
 
+**Technical skills**
+- Fear of the **technical requirements**, especially for students from the [alfa and gamma faculties]( https://cage.ugent.be/~gvernaev/uni.nl.html). 
+
+> Using GitHub might indeed require some programming skills. However, because we are using open source software, there are a number of great [GitHub guides]( https://guides.github.com/) that are available online. Also, students equally have to find their way on other platforms so any platform will come at an initial learning cost.
+
+**Social pressure**
+- Social media still gets the most traffic, how will we be able to get the conversation on **social media** back to the course?
+
+> The first question is: is this really our objective? Facebook and other social media can still be used if the students prefer this. In that case, our URLs can at least make it easier to refer to specific parts of the courses and thus make communication about the course easier. However, we off course trust that the platform we offer has major benefits. The structure of the course functions as the backbone on which questions and suggestions can be attached, instantly organizing the interaction among students in an efficient way. Students can easily incorporate notes, additions and corrections from other students in their own course.
+
+- Fear of **saying something stupid** on a public forum.
+
+> On our platform, students can opt to stay anonymous, even when the course is hidden behind a CAS login system. Also, even when not anonymous, you can remove or correct any comments you made. This prevents the forums of becoming a _wall of shame_ or overly cluttered.
+
 
 ***
 
