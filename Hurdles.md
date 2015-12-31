@@ -58,6 +58,7 @@ Note: safety is a recurrent theme here
 * benefit of using GitHub: the professor and the assistants (the authors) remain the owner of the course and can approve or reject suggestions by the students (the contributors)
 * GitHub works decentralized: the slides are yours, and you can place them on any platform that you want
 
+By using open source software, we are able to make use of the tools that are being developed elsewhere.
 
 ## Hurdles for the UGent
 
