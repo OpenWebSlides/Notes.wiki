@@ -88,10 +88,10 @@ These are the UGent experts who might be able to contribute to the project by sh
 * Minerva team
 
 **Communication related**
-* communication experts: [Center for Persuasive Communication](http://www.cepec.ugent.be/members/) at the Faculty of Political and Social Sciences
-* communication experts: [Research group for Media and ICT (MICT)](http://www.ugent.be/ps/communicatiewetenschappen/en/research/mict/overview.htm) at the Faculty of Political and Social Sciences
-* communication experts: David De Wolf (David.DeWolf@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
-* communication experts: Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
+* [Center for Persuasive Communication](http://www.cepec.ugent.be/members/) at the Faculty of Political and Social Sciences
+* [Research group for Media and ICT (MICT)](http://www.ugent.be/ps/communicatiewetenschappen/en/research/mict/overview.htm) at the Faculty of Political and Social Sciences
+* David De Wolf (David.DeWolf@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
+* Ineke Imbo (Ineke.Imbo@UGent.be) of the [scientific communication unit](http://www.augent.be/index.php/wetenschapscommunicatie)
 
 **Education related**
 * [Onderwijsraad](https://www.ugent.be/intranet/nl/bestuur/centraal/onderwijsraad)
