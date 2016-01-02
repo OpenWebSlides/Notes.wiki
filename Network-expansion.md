@@ -85,7 +85,7 @@ These are people who we think might be interested in the project in a later phas
 
 **Students**
 
-And of course we should connect to the students too. Now or later
+And of course we should connect to the students too. Now or later.
 
 * students who like to program: [Zeus](https://zeus.ugent.be/)
 * students who like to program: [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
