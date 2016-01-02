@@ -77,7 +77,7 @@ These are the people or departments who might be teaching courses with open webs
 * current Latex users?
 
 **alpha and gamma sciences**
-* [Willy van Eeckhoutte](http://www.bellaw.be/van-eeckhoutte/nl/onze-advocaten/lawyer/47/willy-van-eeckhoutte)
+* at the Faculty of Law: [Willy van Eeckhoutte](http://www.bellaw.be/van-eeckhoutte/nl/onze-advocaten/lawyer/47/willy-van-eeckhoutte)
 
 And of course we should connect to the students too.
 * students who like to program: [Zeus](https://zeus.ugent.be/)
