@@ -63,9 +63,10 @@ Our goal is to bring these pioneers together in a _community of practice_ (CoP).
 
 ### UGent pioneers 
 
-These are the people or departments who might be teaching courses with open webslides, Jupyter notebooks etc.
+**Beta sciences**
 
-**beta sciences**
+These are the people or departments who might be teaching courses with open webslides, Jupyter notebooks etc. We might want to contact these people as soon as possible.
+
 * other pioneers at [Elis](https://www.elis.ugent.be/en/node/1214) (in particular [Multimedia Lab](http://multimedialab.elis.ugent.be/about))?
 * other pioneers at the Faculty of Bioscience Engineering?
 * other pioneers at the _technologiepark_?
@@ -76,10 +77,16 @@ These are the people or departments who might be teaching courses with open webs
 * [Jan De Neve](https://www.linkedin.com/in/jan-de-neve-5b042032) (from the Faculty of Bioscience Engineering and teaches statistics in 1st bachelor of psychology)
 * current Latex users?
 
-**alpha and gamma sciences**
+**Alpha and gamma sciences**
+
+These are people who we think might be interested in the project in a later phase (e.g. 1st semester of next academic year).
+
 * at the Faculty of Law: [Willy van Eeckhoutte](http://www.bellaw.be/van-eeckhoutte/nl/onze-advocaten/lawyer/47/willy-van-eeckhoutte)
 
-And of course we should connect to the students too.
+**Students**
+
+And of course we should connect to the students too. Now or later
+
 * students who like to program: [Zeus](https://zeus.ugent.be/)
 * students who like to program: [Cicero mailing list](https://mail.elis.ugent.be/mailman/listinfo/cicero)
 * student organizations
