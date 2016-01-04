@@ -6,12 +6,14 @@ Overall, our goal is to reduce the distance between:
 * fragments of the course material
 * various courses
 * the course and the conversation about the course
-* students and fellow-students 
-* students and professors
-* student feedback and course improvement
+* pioneers at the UGent (Community of Practice)
+* students and fellow-students (learning community)
+* students and professors (learning community)
+* student feedback and course improvement (co-creation + speed of feedback)
 * the course and society
 * the UGent and future students
 * the UGent and future collaborators
+* software and hardware (slides on a mobile device)
 
 ## Overarching goals
 
