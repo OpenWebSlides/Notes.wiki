@@ -32,10 +32,10 @@ Already involved:
 * Faculty of Medicine and Health Sciences
 * Faculty of Sciences
 * Faculty of Law
+* Faculty of Arts and Philosophy
 
 Not yet involved:
 * Faculty of Political and Social Sciences
-* Faculty of Arts and Philosophy
 * Faculty of Economics and Business Administration
 * Faculty of Veterinary Medicine
 * Faculty of Pharmaceutical Sciences
