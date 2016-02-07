@@ -31,7 +31,6 @@ Wij willen een centraal platform creëren waar studenten documenten kunnen plaat
 Docenten trachten op een vernieuwende manier les te geven, maar weten niet altijd hoe dat moet. Laat studenten ter compensatie van een examenonderdeel de leerstof visueel vertalen in bijvoorbeeld mindmaps, video’s en flowcharts. Na een grondige controle worden degelijke visualiseringen beschikbaar gesteld op Minerva.
 
 **Zeg het met animaties**
-
 3D-animaties zijn geknipt om om complexe principes helder voor te stellen, maar je hebt er wel vakkennis en grafische skills voor nodig. Alle professoren moeten daarom bij een team van specialisten kunnen aankloppen. Door de animaties een unieke UGent look-and-feel mee te geven en ze vrij beschikbaar te stellen op het internet winnen we bovendien aan internationale naambekendheid.
 
 **Het plezier om te leren**
