@@ -48,6 +48,13 @@
 <img src="https://pbs.twimg.com/profile_images/2157137009/avatar_kopie_400x400.png" width="100">|[Rémy Bonnaffé](http://remybonnaffe.com/)|Faculty of Law|2nd master student|specializes in corporate law, intellectual property law|remy.bonnaffe@gmail.com|[@remybonnaffe](https://twitter.com/remybonnaffe)
 <img src="http://www.law.ugent.be/fli/user/images/user21.png" width="100">|[Hendrik Van Hees](http://www.law.ugent.be/fli/staff/staff.php?staffid=21)|Faculty of Law|Professor|teaches intellectual property law|hendrik.vanhees@ugent.be |[ ]()
 
+## Master of Statistical Data Analysis
+
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="https://secure.gravatar.com/avatar/1e8ce2ec3729682e8bd54d7f88b4125d.jpg?r=g&d=mm" width="100">|[Peter Dawyndt](http://www.twist.ugent.be/index.php?page=personeel&ugentid=801001355633)|Faculty of Sciences|Professor|Teaches a.o. at the MaStat, driving force behind the Jupyter Notebooks at UGent|Peter.Dawyndt@UGent.be|[@dawyndt](https://twitter.com/dawyndt)
+<img src="http://www.vub.ac.be/EXTO/UserFiles/File/SOPS/Johan.JPG" width="100">|[Johan Steen](https://www.linkedin.com/in/jsteen1)|Faculty of Sciences|PhD candidate|represents the teaching assistants at the MaStat|Johan.Steen@ugent.be|[]()
+
 ## Digital education unit at Artevelde
 
  |Name|Contribution|Email|Twitter
