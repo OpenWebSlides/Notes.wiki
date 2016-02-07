@@ -55,6 +55,13 @@
 <img src="https://secure.gravatar.com/avatar/1e8ce2ec3729682e8bd54d7f88b4125d.jpg?r=g&d=mm" width="100">|[Peter Dawyndt](http://www.twist.ugent.be/index.php?page=personeel&ugentid=801001355633)|Faculty of Sciences|Professor|Teaches a.o. at the MaStat, driving force behind the Jupyter Notebooks at UGent|Peter.Dawyndt@UGent.be|[@dawyndt](https://twitter.com/dawyndt)
 <img src="http://www.vub.ac.be/EXTO/UserFiles/File/SOPS/Johan.JPG" width="100">|[Johan Steen](https://www.linkedin.com/in/jsteen1)|Faculty of Sciences|PhD candidate|represents the teaching assistants at the MaStat|Johan.Steen@ugent.be|[]()
 
+## UGent pioneering teachers
+
+ |Name|Faculty|Position|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="https://sites.google.com/site/jandeneve1/_/rsrc/1441867667551/home/ProfielFoto.jpg" width="100">|[Jan De Neve](https://sites.google.com/site/jandeneve1/)|Faculty of Psychology|Professor|Teaches Statistiek I|Jan.DeNeve@UGent.be|[]()
+<img src="http://www.flw.ugent.be/index.php?id=40&type=content&departmentnumber=lw17&ugentid=802000650643&thumb=1" width="100">|[Koenraad Jonckheere](https://www.linkedin.com/in/koenraad-jonckheere-b9411a29)|Faculty of Arts and Philosophy|Professor|Teaches art history|Koenraad.Jonckheere@UGent.be|[@koen_jonckheere](https://twitter.com/koen_jonckheere)
+
 ## Educational innovation units at UGent
 
  |Name|Contribution|Email|Twitter
