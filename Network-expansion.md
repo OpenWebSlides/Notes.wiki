@@ -19,6 +19,39 @@ Here is an overview of the partners that we have reached already with the Open W
 <img src="http://jongeacademie.be/wp-content/uploads/cache/2013/10/jonckheere2-opheld1/944548659.jpg" width="100">|Koenraad Jonckheere|assistant professor in northern renaissance and baroque art|Koenraad.Jonckheere@UGent.be|[@koen_jonckheere](https://twitter.com/koen_jonckheere)
 <img src="http://users.ugent.be/~mvalcke/CV/images/V6763.jpg" width="100">|Martin Valcke|professor instructional sciences|Martin.Valcke@UGent.be|[@mvalcke1](https://twitter.com/mvalcke1)
 
+## Innoversity Challenge ideas
+
+**Open Webslides**
+Via een een open-source platform vullen studenten webslides aan en delen ze updates. Populaire aanpassingen vinden snel hun weg naar de docenten, die ze in één klik kunnen valideren? Zij kunnen webslides ook delen op sociale media en zo de expertise buiten de UGent verspreiden.
+
+**Gecentraliseerde supernotities**
+Wij willen een centraal platform creëren waar studenten documenten kunnen plaatsen en reviewen. Een beloningssysteem met badges kan voor extra prikkels zorgen. Ook willen we een alarmknop invoeren waarmee studenten bij ernstige problemen de bevoegde studentenvertegenwoordiger kunnen inlichten.
+
+**Bevattelijke visualisering**
+Docenten trachten op een vernieuwende manier les te geven, maar weten niet altijd hoe dat moet. Laat studenten ter compensatie van een examenonderdeel de leerstof visueel vertalen in bijvoorbeeld mindmaps, video’s en flowcharts. Na een grondige controle worden degelijke visualiseringen beschikbaar gesteld op Minerva.
+
+**Zeg het met animaties**
+
+3D-animaties zijn geknipt om om complexe principes helder voor te stellen, maar je hebt er wel vakkennis en grafische skills voor nodig. Alle professoren moeten daarom bij een team van specialisten kunnen aankloppen. Door de animaties een unieke UGent look-and-feel mee te geven en ze vrij beschikbaar te stellen op het internet winnen we bovendien aan internationale naambekendheid.
+
+**Het plezier om te leren**
+We willen een mobiele game te ontwikkelen waarmee studenten het in een leuke omgeving tegen elkaar kunnen opnemen met interessante vragen over de leerstof. Onze game verhoogt de betrokkenheid van de studenten zonder professoren en personeel te overladen. Daarnaast krijgt iedereen op een aangename manier feedback over het leerproces.
+
+**Interdisciplinair leerplatform**
+Op een vak- en faculteitsoverschrijdend digitaal kennisplatform zouden studenten en onderzoekers hulp kunnen aanbieden of vragen. Deze gratis tutoractiviteit kan ondersteund worden door bijvoorbeeld een valorisatie in credits of een certificaat en kan de ideale opstap zijn naar projecten als open badges en consultancy.
+
+**Interactieve app**
+Tijdens de les krijgen studenten vaak amper respons. Studenten gaan pas achteraf bijkomende informatie inwinnen, terwijl die eigenlijk voor iedereen nuttig kan zijn. Onze interactieve app stelt lesgevers in staat om sneller te weten te komen of iedereen wel mee is. Studenten kunnen ook anoniem vragen posten.
+
+**Open badges**
+Elke student vult zijn opleiding en studententijd anders in, met keuzevakken, seminaries, engagement in verenigingen enz. Met open badges zou je je je volledige UGent-profiel online in kaart kunnen brengen, met al je vaardigheden, interesses en prestaties.
+
+**Link met bedrijven en andere faculteiten**
+Ons online platform bevat een consulting-gedeelte waarin bedrijven opdrachten kunnen posten. Een gatekeeper stelt vervolgens een geschikt team van studenten samen. De deelnemers krijgen in ruil voor hun low-cost services een certificaat. Anderzijds is er ook een open forum waar studenten met complementaire skills samen innovatieve ideeën kunnen ontwikkelen.
+
+**Realtime infrastructuur**
+Aanvankelijk vormden wij twee teams, maar we hebben onze krachten gebundeld. We willen een systeem opzetten om vlot vrije studeerplekken, computers of lokalen te vinden en te reserveren. Het reële gebruik van infrastructuur zouden we in real time kunnen bijhouden op basis van de aanwezige wifiapparaten, maar we denken ook aan een app.
+
 ## Faculties
 
 ### Faculties involved in Open Webslides project
