@@ -7,6 +7,7 @@ Below we will list the problems that our three main stakeholders currently face.
 **Fragmented courses**
 * Course material is fragmented across multiple platforms (slides, course text, course notes, external tutorials, articles, lab notes, exercises).
 * This fragmentation is particularly noticeable across courses because each professor uses his/her own favorite platform (external to Minerva).
+* Although audiovisual and interactive material exist, they are often located at external platform and not embedded within the slides and/or courses.
 
 **Courses are not updated**
 * The feedback elicited from the students during course and teacher evaluations at the end of the year doesn't lead to visible changes, so why participate?
@@ -38,7 +39,7 @@ Below we will list the problems that our three main stakeholders currently face.
 
 **Education needs to be more time efficient**
 * Professors and teaching postdoctoral researchers are mainly rewarded for their publications, not for their teaching. So they want to waste as little time as possible.
-* Keeping a course up to date is no priority.
+* Keeping a course up to date requires a lot of effort and it is often unclear what problems need to be tackled.
 * High amount of emails from students clutter up the inbox.
 * When sending question emails, students often fail to specify on what particular part of the course they have a question.
 
