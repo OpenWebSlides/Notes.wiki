@@ -16,7 +16,7 @@ Keep in mind that most tools that enhance learning actually feel very bad for th
 
 **Overarching goals**
 * 21st century skills
-* open is the default mindset 
+* open is the default mindset (though closed remains an option)
 
 **No more fragmented courses**
 * integrated course material with embedded media, code etc.
