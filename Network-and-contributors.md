@@ -55,6 +55,12 @@
 <img src="https://secure.gravatar.com/avatar/1e8ce2ec3729682e8bd54d7f88b4125d.jpg?r=g&d=mm" width="100">|[Peter Dawyndt](http://www.twist.ugent.be/index.php?page=personeel&ugentid=801001355633)|Faculty of Sciences|Professor|Teaches a.o. at the MaStat, driving force behind the Jupyter Notebooks at UGent|Peter.Dawyndt@UGent.be|[@dawyndt](https://twitter.com/dawyndt)
 <img src="http://www.vub.ac.be/EXTO/UserFiles/File/SOPS/Johan.JPG" width="100">|[Johan Steen](https://www.linkedin.com/in/jsteen1)|Faculty of Sciences|PhD candidate|represents the teaching assistants at the MaStat|Johan.Steen@ugent.be|[]()
 
+## Educational innovation units at UGent
+
+ |Name|Contribution|Email|Twitter
+---|---|---|---|---|---|---
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/000/236/31b/06b6cb9.jpg" width="100">|[Kris Erauw](https://www.linkedin.com/in/kriserauw)|educational developer|kris.erauw@ugent.be|[@kerauw](https://twitter.com/kerauw)
+
 ## Digital education unit at Artevelde
 
  |Name|Contribution|Email|Twitter
