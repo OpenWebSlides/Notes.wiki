@@ -95,9 +95,9 @@ Ons online platform bevat een consulting-gedeelte waarin bedrijven opdrachten ku
 
  | | |  
  ---|---|--- 
-<img src="" width="100">| [Pieter-Jan De Mulder]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Hannes Saeid Bakhsh]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [William Florin]()| Economie en Bedrijfskunde
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Pieter-Jan De Mulder](https://www.linkedin.com/in/demulderpieterjan)| Ingenieurswetenschappen en Architectuur
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Hannes Saeid Bakhsh](https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAS2AAAAJDRlNDRjOTFiLTRhNWQtNGI5ZC1iYWRhLTc5OTE3YTBhMTc2ZA.jpg)| Ingenieurswetenschappen en Architectuur
+<img src="" width="100">| [William Florin](https://www.linkedin.com/in/william-florin-4b843175)| Economie en Bedrijfskunde
 
 **Realtime infrastructuur**
 Aanvankelijk vormden wij twee teams, maar we hebben onze krachten gebundeld. We willen een systeem opzetten om vlot vrije studeerplekken, computers of lokalen te vinden en te reserveren. Het reële gebruik van infrastructuur zouden we in real time kunnen bijhouden op basis van de aanwezige wifiapparaten, maar we denken ook aan een app.
