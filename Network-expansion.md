@@ -65,30 +65,30 @@ Op een vak- en faculteitsoverschrijdend digitaal kennisplatform zouden studenten
 
  | | |  
  ---|---|--- 
-<img src="" width="100">| [Sarah De Prins]()| Psychologie en Pedagogische Wetenschappen
-<img src="" width="100">| [Clio Janssens]()| Psychologie en Pedagogische Wetenschappen
-<img src="" width="100">| [Dries Defever]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Jonas Anseeuw]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Rob De Staelen]()| Ingenieurswetenschappen en Architectuur
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAASOAAAAJGM0ZjQ0MTI2LTIxMTQtNDY2Mi1iNTU0LTkxNDJjMThlYTdiYQ.jpg" width="100">| [Sarah De Prins](https://www.linkedin.com/in/sarah-de-prins-a17056107)| Psychologie en Pedagogische Wetenschappen
+<img src="https://media.licdn.com/media/p/8/000/296/1ce/23b7cff.jpg" width="100">| [Clio Janssens](https://www.linkedin.com/in/clio-janssens-399b716b)| Psychologie en Pedagogische Wetenschappen
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Dries Defever]()| Ingenieurswetenschappen en Architectuur
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAU2AAAAJDJmNGQ2Y2U2LThiODktNDkzNy1iZmViLWMyMThiOTcyMmIwNA.jpg" width="100">| [Jonas Anseeuw](https://www.linkedin.com/in/jonasanseeuw)| Ingenieurswetenschappen en Architectuur
+<img src="http://cage.ugent.be/~rds/rob.png" width="100">| [Rob De Staelen](http://cage.ugent.be/~rds/)| Ingenieurswetenschappen en Architectuur
 
 **Interactieve app**
 Tijdens de les krijgen studenten vaak amper respons. Studenten gaan pas achteraf bijkomende informatie inwinnen, terwijl die eigenlijk voor iedereen nuttig kan zijn. Onze interactieve app stelt lesgevers in staat om sneller te weten te komen of iedereen wel mee is. Studenten kunnen ook anoniem vragen posten.
 
  | | |  
  ---|---|--- 
-<img src="" width="100">| [Morgane Janssens]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Louise Catthoor]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Kevin De Ras]()| Ingenieurswetenschappen en Architectuur
+<img src="https://pbs.twimg.com/profile_images/631021778496786432/IoaX7BqD_400x400.jpg" width="100">| [Morgane Janssens](https://twitter.com/EnagromJ/likes)| Ingenieurswetenschappen en Architectuur
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAX_AAAAJGU4MmM3YmI4LTE2YjEtNGI0Yi04OWIxLTMzYTc4MDg0MWQ0OA.jpg" width="100">| [Louise Catthoor](https://www.linkedin.com/in/louise-catthoor-761449106)| Ingenieurswetenschappen en Architectuur
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Kevin De Ras]()| Ingenieurswetenschappen en Architectuur
 
 **Open badges**
 Elke student vult zijn opleiding en studententijd anders in, met keuzevakken, seminaries, engagement in verenigingen enz. Met open badges zou je je je volledige UGent-profiel online in kaart kunnen brengen, met al je vaardigheden, interesses en prestaties.
 
  | | |  
  ---|---|--- 
-<img src="" width="100">| [Arne Coutteau]()| Wetenschappen
-<img src="" width="100">| [Jana Asselman]()| Bio-ingenieurswetenschappen
-<img src="" width="100">| [Astrid Decloedt]()| Ingenieurswetenschappen en Architectuur
-<img src="" width="100">| [Anke Dedeene]()| Psychologie en Pedagogische Wetenschappen
+<img src="https://pbs.twimg.com/profile_images/568760328167489536/Cmi6_xir_400x400.jpeg" width="100">| [Arne Coutteau](https://twitter.com/arcoutte_c)| Wetenschappen
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAb2AAAAJDg3Y2Y5ZmFkLWQ3NWMtNDMyMC04ZGQyLWZmZWFkNWViZTYzOQ.jpg" width="100">| [Jana Asselman](https://www.linkedin.com/in/jana-asselman-9873a121)| Bio-ingenieurswetenschappen
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Astrid Decloedt]()| Ingenieurswetenschappen en Architectuur
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Anke Dedeene]()| Psychologie en Pedagogische Wetenschappen
 
 **Link met bedrijven en andere faculteiten**
 Ons online platform bevat een consulting-gedeelte waarin bedrijven opdrachten kunnen posten. Een gatekeeper stelt vervolgens een geschikt team van studenten samen. De deelnemers krijgen in ruil voor hun low-cost services een certificaat. Anderzijds is er ook een open forum waar studenten met complementaire skills samen innovatieve ideeën kunnen ontwikkelen.
