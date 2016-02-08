@@ -56,9 +56,9 @@ We willen een mobiele game te ontwikkelen waarmee studenten het in een leuke omg
 
  | | |  
  ---|---|--- 
-<img src="" width="100">| [Jeroen Neckebrouck]()| Economie en Bedrijfskunde
-<img src="" width="100">| [Elke Minnaert]()| Economie en Bedrijfskunde
-<img src="" width="100">| [Evelien Opdecam]()| Economie en Bedrijfskunde
+<img src="https://pbs.twimg.com/profile_images/471281631223750657/1xDHOXG8_400x400.jpeg" width="100">| [Jeroen Neckebrouck](https://twitter.com/neckebrouck)| Economie en Bedrijfskunde
+<img src="http://www.accounting.ugent.be/wp-content/uploads/connections-images/elke-minnaert/DSC_0022-7adfca7fc1c8513f11b9e80fb41d620d.jpg" width="100">| [Elke Minnaert](http://www.accounting.ugent.be/people/name/elke-minnaert/)| Economie en Bedrijfskunde
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/4/005/09c/1de/1309cc7.jpg" width="100">| [Evelien Opdecam](https://www.linkedin.com/in/evelien-opdecam-a025b128)| Economie en Bedrijfskunde
 
 **Interdisciplinair leerplatform**
 Op een vak- en faculteitsoverschrijdend digitaal kennisplatform zouden studenten en onderzoekers hulp kunnen aanbieden of vragen. Deze gratis tutoractiviteit kan ondersteund worden door bijvoorbeeld een valorisatie in credits of een certificaat en kan de ideale opstap zijn naar projecten als open badges en consultancy.
