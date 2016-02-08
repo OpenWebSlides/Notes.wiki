@@ -27,40 +27,45 @@ Via een een open-source platform vullen studenten webslides aan en delen ze upda
 **Gecentraliseerde supernotities**
 Wij willen een centraal platform creëren waar studenten documenten kunnen plaatsen en reviewen. Een beloningssysteem met badges kan voor extra prikkels zorgen. Ook willen we een alarmknop invoeren waarmee studenten bij ernstige problemen de bevoegde studentenvertegenwoordiger kunnen inlichten.
 
+ | | |  
+ ---|---|--- 
 <img src="http://www.schamper.ugent.be/files/imagecache/regulier/images/foreignaffairs.png" width="100">| [Selin Bakistanli](https://twitter.com/antiselin)| Rechtsgeleerdheid
----|---|--- 
 <img src="https://media.licdn.com/media/AAEAAQAAAAAAAAWTAAAAJDgxZTI1MTdlLTlmNDUtNDE1MC1hYjc5LTM5MTg2YWRkODZkZQ.jpg" width="100">| [Matthias Herthoge](https://www.linkedin.com/in/matthiasherthoge)| Ingenieurswetenschappen en Architectuur
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAQ-AAAAJDc1ZGViMWM0LTIyZmUtNDNiNS05OGU1LWYwOTdhYzY0OWJhYQ.jpg" width="100">| [Tim Hautekiet](https://www.linkedin.com/in/tim-hautekiet-107565109)| Politieke en Sociale Wetenschappen
 
 **Bevattelijke visualisering**
 Docenten trachten op een vernieuwende manier les te geven, maar weten niet altijd hoe dat moet. Laat studenten ter compensatie van een examenonderdeel de leerstof visueel vertalen in bijvoorbeeld mindmaps, video’s en flowcharts. Na een grondige controle worden degelijke visualiseringen beschikbaar gesteld op Minerva.
 
+ | | |  
+ ---|---|--- 
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/7/005/091/2ca/0d885d5.jpg" width="100">| [Sven Vermeulen](https://www.linkedin.com/in/sven-vermeulen-2b03ab60)| Psychologie en Pedagogische Wetenschappen
----|---|--- 
 <img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Iris Malfait]()| Psychologie en Pedagogische Wetenschappen
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAYZAAAAJDc4YmZjMDllLTZmZGQtNDBlOC04Yzk4LTMwNjk5MDhlNDhmZg.jpg" width="100">| [Frédérique De Baerdemaeker](https://www.linkedin.com/in/fr%C3%A9d%C3%A9rique-de-baerdemaeker-6a265610b)| Ingenieurswetenschappen en Architectuur
 
 **Zeg het met animaties**
 3D-animaties zijn geknipt om om complexe principes helder voor te stellen, maar je hebt er wel vakkennis en grafische skills voor nodig. Alle professoren moeten daarom bij een team van specialisten kunnen aankloppen. Door de animaties een unieke UGent look-and-feel mee te geven en ze vrij beschikbaar te stellen op het internet winnen we bovendien aan internationale naambekendheid.
 
+ | | |  
+ ---|---|--- 
 <img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Stijn Derammelaere](https://telefoonboek.ugent.be/en/people/802000481396)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
----|---|--- 
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/005/039/3c7/3b174f1.jpg" width="100">| [Bram Vervisch](https://www.linkedin.com/in/bramvervisch/nl)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
 <img src="https://media.licdn.com/media/p/2/005/046/36b/30d929d.jpg" width="100">| [Simon Houwen](https://www.linkedin.com/in/simon-houwen-00225648?authType=NAME_SEARCH&authToken=5XNv)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
 
 **Het plezier om te leren**
 We willen een mobiele game te ontwikkelen waarmee studenten het in een leuke omgeving tegen elkaar kunnen opnemen met interessante vragen over de leerstof. Onze game verhoogt de betrokkenheid van de studenten zonder professoren en personeel te overladen. Daarnaast krijgt iedereen op een aangename manier feedback over het leerproces.
 
+ | | |  
+ ---|---|--- 
 <img src="" width="100">| [Jeroen Neckebrouck]()| Economie en Bedrijfskunde
----|---|--- 
 <img src="" width="100">| [Elke Minnaert]()| Economie en Bedrijfskunde
 <img src="" width="100">| [Evelien Opdecam]()| Economie en Bedrijfskunde
 
 **Interdisciplinair leerplatform**
 Op een vak- en faculteitsoverschrijdend digitaal kennisplatform zouden studenten en onderzoekers hulp kunnen aanbieden of vragen. Deze gratis tutoractiviteit kan ondersteund worden door bijvoorbeeld een valorisatie in credits of een certificaat en kan de ideale opstap zijn naar projecten als open badges en consultancy.
 
+ | | |  
+ ---|---|--- 
 <img src="" width="100">| [Sarah De Prins]()| Psychologie en Pedagogische Wetenschappen
----|---|--- 
 <img src="" width="100">| [Clio Janssens]()| Psychologie en Pedagogische Wetenschappen
 <img src="" width="100">| [Dries Defever]()| Ingenieurswetenschappen en Architectuur
 <img src="" width="100">| [Jonas Anseeuw]()| Ingenieurswetenschappen en Architectuur
@@ -69,16 +74,18 @@ Op een vak- en faculteitsoverschrijdend digitaal kennisplatform zouden studenten
 **Interactieve app**
 Tijdens de les krijgen studenten vaak amper respons. Studenten gaan pas achteraf bijkomende informatie inwinnen, terwijl die eigenlijk voor iedereen nuttig kan zijn. Onze interactieve app stelt lesgevers in staat om sneller te weten te komen of iedereen wel mee is. Studenten kunnen ook anoniem vragen posten.
 
+ | | |  
+ ---|---|--- 
 <img src="" width="100">| [Morgane Janssens]()| Ingenieurswetenschappen en Architectuur
----|---|--- 
 <img src="" width="100">| [Louise Catthoor]()| Ingenieurswetenschappen en Architectuur
 <img src="" width="100">| [Kevin De Ras]()| Ingenieurswetenschappen en Architectuur
 
 **Open badges**
 Elke student vult zijn opleiding en studententijd anders in, met keuzevakken, seminaries, engagement in verenigingen enz. Met open badges zou je je je volledige UGent-profiel online in kaart kunnen brengen, met al je vaardigheden, interesses en prestaties.
 
+ | | |  
+ ---|---|--- 
 <img src="" width="100">| [Arne Coutteau]()| Wetenschappen
----|---|--- 
 <img src="" width="100">| [Jana Asselman]()| Bio-ingenieurswetenschappen
 <img src="" width="100">| [Astrid Decloedt]()| Ingenieurswetenschappen en Architectuur
 <img src="" width="100">| [Anke Dedeene]()| Psychologie en Pedagogische Wetenschappen
@@ -86,20 +93,22 @@ Elke student vult zijn opleiding en studententijd anders in, met keuzevakken, se
 **Link met bedrijven en andere faculteiten**
 Ons online platform bevat een consulting-gedeelte waarin bedrijven opdrachten kunnen posten. Een gatekeeper stelt vervolgens een geschikt team van studenten samen. De deelnemers krijgen in ruil voor hun low-cost services een certificaat. Anderzijds is er ook een open forum waar studenten met complementaire skills samen innovatieve ideeën kunnen ontwikkelen.
 
+ | | |  
+ ---|---|--- 
 <img src="" width="100">| [Pieter-Jan De Mulder]()| Ingenieurswetenschappen en Architectuur
----|---|--- 
 <img src="" width="100">| [Hannes Saeid Bakhsh]()| Ingenieurswetenschappen en Architectuur
 <img src="" width="100">| [William Florin]()| Economie en Bedrijfskunde
 
 **Realtime infrastructuur**
 Aanvankelijk vormden wij twee teams, maar we hebben onze krachten gebundeld. We willen een systeem opzetten om vlot vrije studeerplekken, computers of lokalen te vinden en te reserveren. Het reële gebruik van infrastructuur zouden we in real time kunnen bijhouden op basis van de aanwezige wifiapparaten, maar we denken ook aan een app.
 
-<img src="" width="100">| [Bono Vanderpoorten]()| Toegepaste Informatica HoGent
----|---|--- 
-<img src="" width="100">| [Victor Sonck]()| Economie en Bedrijfskunde
-<img src="" width="100">| [Thomas Present]()| Economie en Bedrijfskunde
+ | | |  
+ ---|---|--- 
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Bono Vanderpoorten]()| Toegepaste Informatica HoGent
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Victor Sonck]()| Economie en Bedrijfskunde
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Thomas Present](https://telefoonboek.ugent.be/en/people/802002131814)| Economie en Bedrijfskunde
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAALEAAAAJDMxZjEyMTk5LTU5YmEtNGZiMy1iNjkxLWM5YjNiNmExMGNiMQ.jpg" width="100">| [Lode Devloo](https://www.linkedin.com/in/lodedevloo)| Psychologie en Pedagogische Wetenschappen
-<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Laura Vermunt]()| Psychologie en Pedagogische Wetenschappen
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Laura Vermunt](https://www.researchgate.net/profile/Laura_Vermunt)| Psychologie en Pedagogische Wetenschappen
 
 ## Faculties
 
