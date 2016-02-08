@@ -37,16 +37,16 @@ Docenten trachten op een vernieuwende manier les te geven, maar weten niet altij
 
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/7/005/091/2ca/0d885d5.jpg" width="100">| [Sven Vermeulen](https://www.linkedin.com/in/sven-vermeulen-2b03ab60)| Psychologie en Pedagogische Wetenschappen
 ---|---|--- 
-<img src="" width="100">| [Iris Malfait]()| Psychologie en Pedagogische Wetenschappen
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Iris Malfait]()| Psychologie en Pedagogische Wetenschappen
 <img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAAYZAAAAJDc4YmZjMDllLTZmZGQtNDBlOC04Yzk4LTMwNjk5MDhlNDhmZg.jpg" width="100">| [Frédérique De Baerdemaeker](https://www.linkedin.com/in/fr%C3%A9d%C3%A9rique-de-baerdemaeker-6a265610b)| Ingenieurswetenschappen en Architectuur
 
 **Zeg het met animaties**
 3D-animaties zijn geknipt om om complexe principes helder voor te stellen, maar je hebt er wel vakkennis en grafische skills voor nodig. Alle professoren moeten daarom bij een team van specialisten kunnen aankloppen. Door de animaties een unieke UGent look-and-feel mee te geven en ze vrij beschikbaar te stellen op het internet winnen we bovendien aan internationale naambekendheid.
 
-<img src="" width="100">| [Stijn Derammelaere]()| Ingenieurswetenschappen en Architectuur, campus Kortrijk
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Stijn Derammelaere](https://telefoonboek.ugent.be/en/people/802000481396)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
 ---|---|--- 
-<img src="" width="100">| [Bram Vervisch]()| Ingenieurswetenschappen en Architectuur, campus Kortrijk
-<img src="" width="100">| [Simon Houwen]()| Ingenieurswetenschappen en Architectuur, campus Kortrijk
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/p/2/005/039/3c7/3b174f1.jpg" width="100">| [Bram Vervisch](https://www.linkedin.com/in/bramvervisch/nl)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
+<img src="https://media.licdn.com/media/p/2/005/046/36b/30d929d.jpg" width="100">| [Simon Houwen](https://www.linkedin.com/in/simon-houwen-00225648?authType=NAME_SEARCH&authToken=5XNv)| Ingenieurswetenschappen en Architectuur, campus Kortrijk
 
 **Het plezier om te leren**
 We willen een mobiele game te ontwikkelen waarmee studenten het in een leuke omgeving tegen elkaar kunnen opnemen met interessante vragen over de leerstof. Onze game verhoogt de betrokkenheid van de studenten zonder professoren en personeel te overladen. Daarnaast krijgt iedereen op een aangename manier feedback over het leerproces.
@@ -98,8 +98,8 @@ Aanvankelijk vormden wij twee teams, maar we hebben onze krachten gebundeld. We 
 ---|---|--- 
 <img src="" width="100">| [Victor Sonck]()| Economie en Bedrijfskunde
 <img src="" width="100">| [Thomas Present]()| Economie en Bedrijfskunde
-<img src="" width="100">| [Lode Devloo]()| Psychologie en Pedagogische Wetenschappen
-<img src="" width="100">| [Laura Vermunt]()| Psychologie en Pedagogische Wetenschappen
+<img src="https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAALEAAAAJDMxZjEyMTk5LTU5YmEtNGZiMy1iNjkxLWM5YjNiNmExMGNiMQ.jpg" width="100">| [Lode Devloo](https://www.linkedin.com/in/lodedevloo)| Psychologie en Pedagogische Wetenschappen
+<img src="http://dandelion.github.io/slides/dandelion-0.10.0/assets/images/logo_github_small.gif" width="100">| [Laura Vermunt]()| Psychologie en Pedagogische Wetenschappen
 
 ## Faculties
 
